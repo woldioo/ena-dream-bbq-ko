@@ -53,7 +53,7 @@ try {
     $zip = Join-Path $work 'payload.zip'
     [IO.Compression.ZipFile]::CreateFromDirectory($stage, $zip)
     New-Item -ItemType Directory -Force -Path $OutputDirectory | Out-Null
-    $output = Join-Path (Resolve-Path -LiteralPath $OutputDirectory).Path 'ENA-Dream-BBQ-KO-Setup-v1.1.exe'
+    $output = Join-Path (Resolve-Path -LiteralPath $OutputDirectory).Path 'ENA-Dream-BBQ-KO-Setup-v1.1.1.exe'
     & $compiler /nologo /target:winexe /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll ("/resource:" + $zip + ",EnaKo.Payload") ("/out:" + $output) (Join-Path $PSScriptRoot 'Installer.cs')
     if ($LASTEXITCODE -ne 0) { throw "설치기를 빌드하지 못했습니다. 컴파일러 종료 코드: $LASTEXITCODE" }
     Get-Item -LiteralPath $output

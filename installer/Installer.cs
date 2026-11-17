@@ -34,7 +34,7 @@ static class Program
     }
 
 
-    const string Version = "1.1";
+    const string Version = "1.1.1";
     static readonly string LogDirectory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ENA-KO", "Logs");
     [ThreadStatic] static OperationLog log;
 

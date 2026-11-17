@@ -1718,8 +1718,7 @@
       "id": "ui-8bed750a0e96",
       "category": "저장 슬롯",
       "en": "Purge Event",
-      "ko": "정화 이벤트",
-      "proposed_ko": "정화 행사",
+      "ko": "정화 행사",
       "locations": [
         {
           "file": "resources.assets",
