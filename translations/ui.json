@@ -1,0 +1,3596 @@
+{
+  "entries": [
+    {
+      "id": "ui-3335605b6cb5",
+      "category": "메인 메뉴",
+      "en": "Continue",
+      "ko": "계속하기",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3280",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-954faf8710b3",
+      "category": "메인 메뉴",
+      "en": "Quit",
+      "ko": "게임 종료",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3281",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-c5013d2278c0",
+      "category": "메인 메뉴",
+      "en": "Extras",
+      "ko": "추가 콘텐츠",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3285",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-514f05c642f0",
+      "category": "메인 메뉴",
+      "en": "Options",
+      "ko": "설정",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3286",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-230e43dcf380",
+      "category": "메인 메뉴",
+      "en": "Quit Game?",
+      "ko": "게임을 종료할까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenu.RequestCloseGame",
+          "key": "Quit Game?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-907580468497",
+      "category": "메인 메뉴",
+      "en": "Are you sure you want to quit?",
+      "ko": "게임을 종료할까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenu.RequestCloseGame",
+          "key": "Are you sure you want to quit?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-65fd8b4bda9f",
+      "category": "메인 메뉴",
+      "en": "Quit",
+      "ko": "종료",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenu.RequestCloseGame",
+          "key": "Quit",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-97d51d7942b5",
+      "category": "메인 메뉴",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenu.RequestCloseGame",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-b5e04e622428",
+      "category": "소생 안내",
+      "en": "Press <size=135%><glyph \"Interact\"></size> to Revive!",
+      "ko": "<nobr><size=135%><glyph \"Interact\"></size> 소생하기</nobr>",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8939",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-5e188ffe6a75",
+      "category": "아이템 획득",
+      "en": "ENA acquired\n{0}",
+      "ko": "에나가 획득했다\n{0}",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6951",
+          "field": "overridenAcquireText",
+          "asset": "Motherboard",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-270064749f55",
+      "category": "아이템 획득",
+      "en": "ENA acquired Board Member <br> <style=whisper>Hold Q to select it for use.",
+      "ko": "에나는 보드 임원을 얻었다. <br> <style=whisper>Q키를 눌러 손에 들어보세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6947",
+          "field": "overridenAcquireText",
+          "asset": "Board Member",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-ff4fc14f884e",
+      "category": "아이템 획득",
+      "en": "The ultimate Board Member.",
+      "ko": "궁극의 보드 임원.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6947",
+          "field": "acquireSubtitle",
+          "asset": "Board Member",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-8a91072086e6",
+      "category": "아이템 획득",
+      "en": "ENA acquired\n{0}",
+      "ko": "에나는 {0}을(를) 얻었다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6948",
+          "field": "overridenAcquireText",
+          "asset": "Chocolates",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-13d232b3782c",
+      "category": "아이템 획득",
+      "en": "Highly valuable!",
+      "ko": "아주 귀중해요!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6948",
+          "field": "acquireSubtitle",
+          "asset": "Chocolates",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-5d50f99660d1",
+      "category": "아이템 획득",
+      "en": "Mayonnaise",
+      "ko": "마요네즈",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6950",
+          "field": "overridenAcquireText",
+          "asset": "Mayonnaise",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-6bc5d4ade0b3",
+      "category": "아이템 획득",
+      "en": "Ovum for the eyes.",
+      "ko": "눈알을 위한 난자.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6950",
+          "field": "acquireSubtitle",
+          "asset": "Mayonnaise",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-e5ff05054073",
+      "category": "아이템 획득",
+      "en": "A shaman could give it a better use.",
+      "ko": "주술사는 이걸 어떻게 쓰는지\n알 것이다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6951",
+          "field": "acquireSubtitle",
+          "asset": "Motherboard",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-cdb154a448de",
+      "category": "아이템 획득",
+      "en": "ENA acquired\n{0}",
+      "ko": "에나는 {0}을(를) 얻었다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6952",
+          "field": "overridenAcquireText",
+          "asset": "Pet",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-b45c293a0ac1",
+      "category": "아이템 획득",
+      "en": "Babies? Pets? Tonight's dinner?<br>No one knows for certain.",
+      "ko": "자식? 애완동물? 오늘 저녁밥?\n누가 알겠어.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6952",
+          "field": "acquireSubtitle",
+          "asset": "Pet",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-006b049494b0",
+      "category": "아이템 획득",
+      "en": "Taxi Driver's head",
+      "ko": "택시 기사의 머리",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6953",
+          "field": "overridenAcquireText",
+          "asset": "TaxiHeads",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-887a753638e6",
+      "category": "아이템 획득",
+      "en": "A talented chauffeur.",
+      "ko": "실력 좋은 운전자다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6953",
+          "field": "acquireSubtitle",
+          "asset": "TaxiHeads",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-9b886002a602",
+      "category": "인벤토리",
+      "en": "Tools",
+      "ko": "도구",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7217",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-c8a45f71b483",
+      "category": "인벤토리",
+      "en": "Jobs",
+      "ko": "의뢰",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9528",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-2f1ad7973432",
+      "category": "인벤토리",
+      "en": "Items",
+      "ko": "아이템",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9565",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-c0ed215ebc8b",
+      "category": "인벤토리",
+      "en": "<style=\"QEntryObj\">[FAILED]</style>",
+      "ko": "<style=\"QEntryObj\">[실패]</style>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.InventoryQuestElement.SetAppearance",
+          "key": "<style=\"QEntryObj\">[FAILED]</style>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-5f5aeee6f6a9",
+      "category": "인벤토리",
+      "en": "<style=\"QEntryObj\">[COMPLETE]</style>",
+      "ko": "<style=\"QEntryObj\">[완료]</style>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.InventoryQuestElement.SetAppearance",
+          "key": "<style=\"QEntryObj\">[COMPLETE]</style>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-4e9c181ecf82",
+      "category": "인벤토리·아이템",
+      "en": "Humanboard",
+      "ko": "휴먼보드",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6947",
+          "field": "title",
+          "asset": "Board Member",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-70e208e2bd7b",
+      "category": "인벤토리·아이템",
+      "en": "A Human Board Member",
+      "ko": "휴먼보드 임원이다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6947",
+          "field": "shortDescription",
+          "asset": "Board Member",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-c60a83002536",
+      "category": "인벤토리·아이템",
+      "en": "The ultimate Board Member. He is not a fan of stampedes. \n\nPlant his head and watch him grow from the bones of the Earth!",
+      "ko": "궁극의 보드 임원. 사람들이 우르르 몰려드는 것을 좋아하지 않는다. \n\n머리를 심어 이 땅에 깊이 뿌리내리고 무럭무럭 자라게 해보자!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6947",
+          "field": "description",
+          "asset": "Board Member",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-78925209f315",
+      "category": "인벤토리·아이템",
+      "en": "Chocolates",
+      "ko": "초콜릿",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6948",
+          "field": "title",
+          "asset": "Chocolates",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-35588c28f8f6",
+      "category": "인벤토리·아이템",
+      "en": "These dogs are sometimes used as money. \nThe symbol in the middle depicts an Hourglass Dog, highly valuable entities.",
+      "ko": "재화로 쓰인다. \n모래시계 멍멍이가 새겨져 있다. 아주 금쪽같은 존재다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6948",
+          "field": "description",
+          "asset": "Chocolates",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-0473d4a7ddeb",
+      "category": "인벤토리·아이템",
+      "en": "Mayonnaise",
+      "ko": "마요네즈",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6950",
+          "field": "title",
+          "asset": "Mayonnaise",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-d945c4530c4a",
+      "category": "인벤토리·아이템",
+      "en": "Egg Cream or Eye Cream?",
+      "ko": "계란 흰자위인가 눈 흰자위인가?",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6950",
+          "field": "shortDescription",
+          "asset": "Mayonnaise",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-dd1e9b2f6640",
+      "category": "인벤토리·아이템",
+      "en": "A special cream best used as a sleep mask. \n\nRelax and cover your eyeballs in absolute ovum.",
+      "ko": "수면 마스크로 쓰기 좋은 특별한 크림. \n\n편안하게, 완벽한 난자 아래 당신의 눈알에 휴식을 주세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6950",
+          "field": "description",
+          "asset": "Mayonnaise",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-488474db2760",
+      "category": "인벤토리·아이템",
+      "en": "Motherboard",
+      "ko": "마더보드",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6951",
+          "field": "title",
+          "asset": "Motherboard",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-075502d86870",
+      "category": "인벤토리·아이템",
+      "en": "A sphere that gives life to that which can also bring about death. \n\nA shaman could give it a better use.",
+      "ko": "죽음을 초래할 수도 있는 존재에게 생명을 불어넣는 구체. \n\n주술사는 이걸 어떻게 쓰는지 알 것이다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6951",
+          "field": "description",
+          "asset": "Motherboard",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-2a3369c92bb5",
+      "category": "인벤토리·아이템",
+      "en": "Pet",
+      "ko": "애완동물",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6952",
+          "field": "title",
+          "asset": "Pet",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-c72bc5312ad8",
+      "category": "인벤토리·아이템",
+      "en": "Lost Pet",
+      "ko": "잃어버린 애완동물",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6952",
+          "field": "shortDescription",
+          "asset": "Pet",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-cba574987873",
+      "category": "인벤토리·아이템",
+      "en": "Babies? Pets? Tonight's dinner? No one knows for certain!",
+      "ko": "자식? 애완동물? 오늘 저녁밥? 누가 알겠어.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6952",
+          "field": "description",
+          "asset": "Pet",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-37c505733ac1",
+      "category": "인벤토리·아이템",
+      "en": "Taxi Drivers Head",
+      "ko": "택시 기사의 머리",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6953",
+          "field": "title",
+          "asset": "TaxiHeads",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-243c88fc3a98",
+      "category": "인벤토리·아이템",
+      "en": "A strange set of heads.",
+      "ko": "이상하게 생긴 머리들이다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6953",
+          "field": "shortDescription",
+          "asset": "TaxiHeads",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-03d2c992b611",
+      "category": "인벤토리·아이템",
+      "en": "A strange trio of heads. \n\nThey babble about the recent ups and downs of Taxi fares.",
+      "ko": "이상한 머리 삼총사. \n\n근래 택시비 변동에 대해 떠들어대고 있다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "6953",
+          "field": "description",
+          "asset": "TaxiHeads",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-d0946578572b",
+      "category": "인벤토리·퀘스트",
+      "en": "Talk to the Receptionist!",
+      "ko": "데스크 직원한테 물어봐!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7136",
+          "field": "title",
+          "asset": "QA_00_00_Find_Receptionist",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-773376d8b485",
+      "category": "인벤토리·퀘스트",
+      "en": "Talk to the Receptionist",
+      "ko": "데스크 직원한테 말을 걸자.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7136",
+          "field": "description",
+          "asset": "QA_00_00_Find_Receptionist",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-d00a9b5fa958",
+      "category": "인벤토리·퀘스트",
+      "en": "HELP NEEDED",
+      "ko": "도움이 필요함!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7136",
+          "field": "title",
+          "asset": "QA_00_00_Find_Receptionist",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-19796d0b846e",
+      "category": "인벤토리·퀘스트",
+      "en": "Talk to the Receptionist!",
+      "ko": "데스크 직원한테 물어봐!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7136",
+          "field": "subtitle",
+          "asset": "QA_00_00_Find_Receptionist",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-558300677d40",
+      "category": "인벤토리·퀘스트",
+      "en": "Downstairs, you'll find the Receptionist. \nUse those interrogative sales tactics of yours and get more info on what's going on here. We need to get rid of this nasty smoke, ENA!",
+      "ko": "밑에 층에 안내원이 있을 거야. \n네 영업 기술을 써서 여기서 무슨 일이 벌어지고 있는지 정보를 더 캐내 봐. 이 고약한 연기부터 없애고 가야 해!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7136",
+          "field": "description",
+          "asset": "QA_00_00_Find_Receptionist",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-426c498b1bdd",
+      "category": "인벤토리·퀘스트",
+      "en": "Find the sources of the smoke!",
+      "ko": "연기의 근원을 찾자!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7137",
+          "field": "title",
+          "asset": "QA_00_01_Deactivate_Smoke",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-db1b41f567cb",
+      "category": "인벤토리·퀘스트",
+      "en": "Find the Sources of Smoke and Disable them.",
+      "ko": "연기의 근원을 찾고 연기를 없애세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7137",
+          "field": "description",
+          "asset": "QA_00_01_Deactivate_Smoke",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-5cd679961d76",
+      "category": "인벤토리·퀘스트",
+      "en": "Return to Froggy in the Hub",
+      "ko": "중심 광장의 프로기를 찾아가자.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7137",
+          "field": "title",
+          "asset": "QA_00_01_Deactivate_Smoke",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-c0ed2bd8bef2",
+      "category": "인벤토리·퀘스트",
+      "en": "Return to Froggy and find the Boss.",
+      "ko": "프로기와 함께 보스를 찾으러 가세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7137",
+          "field": "description",
+          "asset": "QA_00_01_Deactivate_Smoke",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-39a35b589314",
+      "category": "인벤토리·퀘스트",
+      "en": "GET RID OF THIS SMOKE!!!",
+      "ko": "이 연기 좀 어떻게 해 줘!!!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7137",
+          "field": "title",
+          "asset": "QA_00_01_Deactivate_Smoke",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-ce2e2ffb8f16",
+      "category": "인벤토리·퀘스트",
+      "en": "All of this cigarette smoke is triggering my allergies! Oh, and it's also in the way of reaching the Boss.\r\nSeems the only entities with the power to get rid of it are those famous Genies. \nENA, let's find each of the Doors’ Genies and convince them to turn off the smoke.\r\n",
+      "ko": "이 담배 연기 때문에 눈물 콧물 다 나오고 있어! 사장을 찾아 가는 길에도 잔뜩 끼어있네.\r\n'지니'들이 이 연기를 없애줄 수 있을 거 같아. \n각 문들을 관할하는 지니를 찾아 연기를 없애달라고 해야겠어.\r\n",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7137",
+          "field": "description",
+          "asset": "QA_00_01_Deactivate_Smoke",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-1f8fe48ce246",
+      "category": "인벤토리·퀘스트",
+      "en": "Find the Missing Witch",
+      "ko": "실종된 마녀를 찾아주기",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "title",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-02de290fefbe",
+      "category": "인벤토리·퀘스트",
+      "en": "The others say she was last seen at the Seal House. Seems important.",
+      "ko": "물개 집에서 모습을 보인 게 마지막이었다고 한게 중요해보인다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "description",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-e7318d2b3481",
+      "category": "인벤토리·퀘스트",
+      "en": "Shaman's Lead",
+      "ko": "주술사의 가르침",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "title",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-afb98c36b5c1",
+      "category": "인벤토리·퀘스트",
+      "en": "One of our sisters is missing, we can't leave without that old hag! Could you please find her? \n\nNOTE: The Shaman directs those seeking the Bathroom to go across the bridge. Is the witch lost somewhere on the other side?",
+      "ko": "우리 식구 하나가 보이질 않는구먼. 그 할망구 없이는 우리가 떠날 수가 없단 말일세! 자네가 어디 있는지 좀 찾아봐 주겠는가? \n\n중요: 주술사가 다리 건너에 있는 화장실을 가리킨다. 다리 너머 어딘가에 있는 건 아닐까?",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "description",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-e6b70e0742a3",
+      "category": "인벤토리·퀘스트",
+      "en": "Get her back to her sisters!",
+      "ko": "마녀를 가족의 품으로!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "title",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-e5a38c477a3c",
+      "category": "인벤토리·퀘스트",
+      "en": "One of our sisters is missing, we can't leave without that old hag! Could you please find her? \n\nNOTE: the missing witch was found on top of a building past the bridge. Find a way to get her back to her relatives!",
+      "ko": "우리 식구 하나가 보이질 않는구먼. 그 할망구 없이는 우리가 떠날 수가 없단 말일세! 자네가 어디 있는지 좀 찾아봐 주겠는가? \n\n중요: 실종됐던 마녀를 다리 너머 건물에서 발견했다. 이제 그녀를 자매들에게 데려다 줄 방법을 찾아보자!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "description",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-8fc38f46682a",
+      "category": "인벤토리·퀘스트",
+      "en": "Have You Seen This Witch?",
+      "ko": "이 마녀를 보신 적 있나요?",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "title",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 4
+        }
+      ]
+    },
+    {
+      "id": "ui-8302c67ab86b",
+      "category": "인벤토리·퀘스트",
+      "en": "One of our sisters is missing, we can't leave without that old hag! Could you please find her? \n\nNOTE: the sisters say the missing witch was last seen at Seal House. ",
+      "ko": "우리 식구 하나가 보이질 않는구먼. 그 할망구 없이는 우리가 떠날 수가 없단 말일세! 자네가 어디 있는지 좀 찾아봐 주겠는가? \n\n중요: 물개 집에서 모습을 보인 게 마지막이었다고 한다. ",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7141",
+          "field": "description",
+          "asset": "QA_01_00_The_Missing_Witch",
+          "occurrence": 4
+        }
+      ]
+    },
+    {
+      "id": "ui-5897682fe2c0",
+      "category": "인벤토리·퀘스트",
+      "en": "Find 4 Pets!",
+      "ko": "애완동물 4마리 찾기!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7142",
+          "field": "title",
+          "asset": "QA_01_01_Pets",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-432bc160a6ba",
+      "category": "인벤토리·퀘스트",
+      "en": "Find Shoryo's 4 missing pets... or babies for money.",
+      "ko": "쇼료가 잃어버린 애완동?물 4마리를 찾아주고 돈을 받으세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7142",
+          "field": "description",
+          "asset": "QA_01_01_Pets",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-77d9821bdb36",
+      "category": "인벤토리·퀘스트",
+      "en": "Return to Shoryo",
+      "ko": "쇼료한테 가기",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7142",
+          "field": "title",
+          "asset": "QA_01_01_Pets",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-6beab8c69ea9",
+      "category": "인벤토리·퀘스트",
+      "en": "Make your way back to the pets' father... or owner.",
+      "ko": "집 떠나온 아가 넷의 아버?지 를 찾아가세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7142",
+          "field": "description",
+          "asset": "QA_01_01_Pets",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-b05dae768788",
+      "category": "인벤토리·퀘스트",
+      "en": "Pets Come Home...",
+      "ko": "우리 귀염둥이들아 어딨니...",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7142",
+          "field": "title",
+          "asset": "QA_01_01_Pets",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-27babe0b1bc7",
+      "category": "인벤토리·퀘스트",
+      "en": "I want my baby back, baby back, baby back, baby back. So mad and hungry at the same time!  \n\nFind my 4 blood-staining pets. Return them to me = many remuneration.",
+      "ko": "내 아가들이 보고 싶고, 보고 싶고, 보고 싶소. 배도 고프고 그냥 아주 미치겠소!  \n\n피 흘리고 다니는 내 아가 4마리를 찾아주시오. 보수도 넉넉히 챙겨드리다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7142",
+          "field": "description",
+          "asset": "QA_01_01_Pets",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-8d95652cdd17",
+      "category": "인벤토리·퀘스트",
+      "en": "Block out those eyes!",
+      "ko": "저 눈 좀 가려봐!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7143",
+          "field": "title",
+          "asset": "QA_01_02_His_Look",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-cc1037da16de",
+      "category": "인벤토리·퀘스트",
+      "en": "Find a way to cover those horrid eyes.",
+      "ko": "꼴 보기 싫은 눈알들을 가려버리세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7143",
+          "field": "description",
+          "asset": "QA_01_02_His_Look",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-22c321b0f628",
+      "category": "인벤토리·퀘스트",
+      "en": "Return to the bridge.",
+      "ko": "다리 앞으로 돌아가기",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7143",
+          "field": "title",
+          "asset": "QA_01_02_His_Look",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-299b11e78ef9",
+      "category": "인벤토리·퀘스트",
+      "en": "Tell Alex what you've done.",
+      "ko": "알렉스에게 뭘 했는지 알려주세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7143",
+          "field": "description",
+          "asset": "QA_01_02_His_Look",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-9520c19d4657",
+      "category": "인벤토리·퀘스트",
+      "en": "Kill That Man's Stare",
+      "ko": "저 눈까리 좀 어떻게 해봐!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7143",
+          "field": "title",
+          "asset": "QA_01_02_His_Look",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-f5e653d724db",
+      "category": "인벤토리·퀘스트",
+      "en": "That man is eyeing my properties from that broken building and without any authorization! \n\nHey, you! Find a way to block out those creepy eyes!",
+      "ko": "저 허름한 건물 위에서 내 허락도 없이 내 재산들을 훔쳐보고 있어! \n\n어이, 너! 저 눈깔 좀 어떻게 가려보라고!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7143",
+          "field": "description",
+          "asset": "QA_01_02_His_Look",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-3a68cd65ead6",
+      "category": "인벤토리·퀘스트",
+      "en": "Find the missing ingredient!",
+      "ko": "나머지 재료를 찾아와라!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7144",
+          "field": "title",
+          "asset": "QA_01_03_Fabricating_Life",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-188271e38108",
+      "category": "인벤토리·퀘스트",
+      "en": "Find a source of life!",
+      "ko": "생명의 씨앗을 찾아오거라!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7144",
+          "field": "description",
+          "asset": "QA_01_03_Fabricating_Life",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-d9db829b9bb5",
+      "category": "인벤토리·퀘스트",
+      "en": "Return to the Shaman",
+      "ko": "주술사에게로 가기",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7144",
+          "field": "title",
+          "asset": "QA_01_03_Fabricating_Life",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-c72162930c0d",
+      "category": "인벤토리·퀘스트",
+      "en": "Bring the motherboard to the shaman.",
+      "ko": "마더보드를 주술사에게 가져다주세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7144",
+          "field": "description",
+          "asset": "QA_01_03_Fabricating_Life",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-3cbb4cb21148",
+      "category": "인벤토리·퀘스트",
+      "en": "Looking for a LIFE?!<br>I KNOW the recipe!",
+      "ko": "생명을 탄생시키고 싶으냐?!<br>내가 어떻게 하는 지 알지!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7144",
+          "field": "title",
+          "asset": "QA_01_03_Fabricating_Life",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-2527d6e83777",
+      "category": "인벤토리·퀘스트",
+      "en": "LIFE is the secret Tool needed to reach the giant orb in the sky—our most glorious Bathroom!\n\nSomeone out there has to have the missing ingredient. Believe me, ENA, when I say that WITCHES carry enough supplies to create MILLIONS of lives.",
+      "ko": "생명은 저 하늘 위 거대한 구체(장엄한 화장실이지!)로 가기 위해 필요한 숨겨진 도구란다!\n\n누군가가 그 핵심 재료를 가지고 있음이 틀림없어. 에나, 마녀들이라면 수백만의 생명을 창조하고도 남을 재료들을 갖고 다닐거다.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7144",
+          "field": "description",
+          "asset": "QA_01_03_Fabricating_Life",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-3b25a1c66f57",
+      "category": "인벤토리·퀘스트",
+      "en": "Find the Taxi Driver’s heads!",
+      "ko": "택시 기사의 머리를 찾자!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "title",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-50a3531a7a7b",
+      "category": "인벤토리·퀘스트",
+      "en": "There is a machine of business here but it has been defiled by the authorities!",
+      "ko": "이곳의 사업 기반이 당국의 공권력에 의해 훼손되었어요!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "description",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-e0e7341d0720",
+      "category": "인벤토리·퀘스트",
+      "en": "Check underground!",
+      "ko": "지하를 뒤져보자!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "title",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-6a93b259e5c1",
+      "category": "인벤토리·퀘스트",
+      "en": "Mysterious enforcers have dragged off the heads of the only taxi driver this town’s got. The damage to the economy must be reversed! \nThey’re probably buried somewhere “deep down”.",
+      "ko": "이상하게 생긴 집행관들이 이 마을에 유일한 택시 기사의 머리를 끌고 가버렸어요. 경제적 피해를 되돌려야 해요! \n머리는 '저 아래 깊은 곳' 어딘가에 묻혀 있을 거예요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "description",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 2
+        }
+      ]
+    },
+    {
+      "id": "ui-c9ba998a923b",
+      "category": "인벤토리·퀘스트",
+      "en": "Investigate the \"gutz tunnels\"!",
+      "ko": "내장 터널을 조사하자!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "title",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-bb16a83f5cc9",
+      "category": "인벤토리·퀘스트",
+      "en": "Mysterious enforcers have dragged off the heads of the only taxi driver this town’s got. The damage to the economy must be reversed! Maybe check the “gutsy-looking tunnels”.",
+      "ko": "이상하게 생긴 집행관들이 이 마을에 유일한 택시 기사의 머리를 끌고 가버렸어요. 경제적 피해를 되돌려야 해요! 내장 같이 생긴 터널 안을 살펴보는 게 어때요?",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "description",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 3
+        }
+      ]
+    },
+    {
+      "id": "ui-d515903b6754",
+      "category": "인벤토리·퀘스트",
+      "en": "Free the head!",
+      "ko": "머리들에게 자유를!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "title",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 4
+        }
+      ]
+    },
+    {
+      "id": "ui-025b04f37ce7",
+      "category": "인벤토리·퀘스트",
+      "en": "The brave self-employed contractor is imprisoned; free him!",
+      "ko": "용기 있는 자영업자가 투옥되었어요. 그를 풀어주세요!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "description",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 4
+        }
+      ]
+    },
+    {
+      "id": "ui-ec2119dec0f7",
+      "category": "인벤토리·퀘스트",
+      "en": "For the Economy!",
+      "ko": "경제를 위하여!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "title",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 5
+        }
+      ]
+    },
+    {
+      "id": "ui-51c54f19746c",
+      "category": "인벤토리·퀘스트",
+      "en": "Mysterious enforcers have dragged off the heads of the only taxi driver this town’s got. The damage to the economy must be reversed!",
+      "ko": "이상하게 생긴 집행관들이 이 마을에 유일한 택시 기사의 머리를 끌고 가버렸어요. 경제적 피해를 되돌려야 해요!",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7145",
+          "field": "description",
+          "asset": "QA_01_04_For_The_Economy",
+          "occurrence": 5
+        }
+      ]
+    },
+    {
+      "id": "ui-f25f59231c3d",
+      "category": "일시정지",
+      "en": "Options",
+      "ko": "설정",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7967",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-fc2151fa8dd6",
+      "category": "일시정지",
+      "en": "Exit Game",
+      "ko": "게임 종료",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8304",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-2ff083d71ec6",
+      "category": "일시정지",
+      "en": "Resume",
+      "ko": "<size=85%><nobr>계속하기</nobr></size>",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9458",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-0d4aefc84d48",
+      "category": "일시정지",
+      "en": "Main Menu",
+      "ko": "메인 메뉴",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9774",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-de2a7a0704b2",
+      "category": "일시정지",
+      "en": "Last Saved: {0}",
+      "ko": "마지막 저장: {0}",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7584",
+          "field": "format"
+        }
+      ]
+    },
+    {
+      "id": "ui-adf581948210",
+      "category": "일시정지",
+      "en": "Last Saved: {0}",
+      "ko": "마지막 저장: {0}",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8625",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-56e0be2a77c5",
+      "category": "일시정지",
+      "en": "Return to Main Menu?",
+      "ko": "메인 메뉴로 돌아갈까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestReturnToMenu",
+          "key": "Return to Main Menu?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-fb9b17b43eab",
+      "category": "일시정지",
+      "en": "Are you sure you want to return to the main menu?\n\n<color=yellow><i>You will lose any unsaved progress.</i></color>",
+      "ko": "메인 메뉴로 돌아갑니다.\n\n<color=yellow><i>저장하지 않은 진행 상황은 사라집니다.</i></color>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestReturnToMenu",
+          "key": "Are you sure you want to return to the main menu?\n\n<color=yellow><i>You will lose any unsaved progress.</i></color>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-ba6421f31652",
+      "category": "일시정지",
+      "en": "Confirm",
+      "ko": "확인",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestReturnToMenu",
+          "key": "Confirm",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-5b66fdd194e4",
+      "category": "일시정지",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestReturnToMenu",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-29ccedda9f6b",
+      "category": "일시정지",
+      "en": "Quit Game?",
+      "ko": "게임을 종료할까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestCloseGame",
+          "key": "Quit Game?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-e9fc05749f01",
+      "category": "일시정지",
+      "en": "Are you sure you want to quit?\n\n<color=yellow><i>You will lose any unsaved progress.</i></color>",
+      "ko": "게임을 종료합니다.\n\n<color=yellow><i>저장하지 않은 진행 상황은 사라집니다.</i></color>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestCloseGame",
+          "key": "Are you sure you want to quit?\n\n<color=yellow><i>You will lose any unsaved progress.</i></color>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-2bcfa19bd3b9",
+      "category": "일시정지",
+      "en": "Quit",
+      "ko": "종료",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestCloseGame",
+          "key": "Quit",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-0435c819fa0a",
+      "category": "일시정지",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.PauseGameOverlay.RequestCloseGame",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-2be2093fc56f",
+      "category": "일시정지",
+      "en": "Unknown",
+      "ko": "알 수 없음",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.LastSaveTimeText.GetLastSaveTime",
+          "key": "Unknown",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-05668a669e48",
+      "category": "일시정지",
+      "en": "Less than a minute ago",
+      "ko": "1분 미만 전",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.LastSaveTimeText.GetLastSaveTime",
+          "key": "Less than a minute ago",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-64b8340a81d4",
+      "category": "일시정지",
+      "en": "1 minute ago",
+      "ko": "1분 전",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.LastSaveTimeText.GetLastSaveTime",
+          "key": "1 minute ago",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-13dc44f7f513",
+      "category": "일시정지",
+      "en": "{0} minutes ago",
+      "ko": "{0}분 전",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.LastSaveTimeText.GetLastSaveTime",
+          "key": "{0} minutes ago",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-86f565d35a28",
+      "category": "일시정지",
+      "en": "Last Saved:\n{0}",
+      "ko": "마지막 저장:\n{0}",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.LastSaveTimeText..ctor",
+          "key": "Last Saved:\n{0}",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-b6ab029f1161",
+      "category": "자판기",
+      "en": "Walk Away",
+      "ko": "물러나기",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9381",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-0512da01e9ce",
+      "category": "자판기",
+      "en": "\nNOT FOR ENA\n",
+      "ko": "\n에나 전용 아님\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.USBrightVendingCorruptCapsule.RegenerateCorruptDescription",
+          "key": "\nNOT FOR ENA\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-d116ab8cf117",
+      "category": "자판기",
+      "en": "Mayonnaise",
+      "ko": "마요네즈",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9741",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-b962b9ee3306",
+      "category": "자판기",
+      "en": "A special cream best used as a sleep mask.\nRelax and cover your eyeballs in absolute ovum.",
+      "ko": "수면 안대로 쓰기 좋은 특제 크림.\n긴장을 풀고, 완벽한 난자로 눈알을 덮어 보세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7517",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-4850bca9865f",
+      "category": "장비 선택",
+      "en": "Select Equipment",
+      "ko": "장비 선택",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8932",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-9c282fd4c5fa",
+      "category": "저장 슬롯",
+      "en": "<color=red>RESET SAVE:",
+      "ko": "<color=red><size=82%><nobr>저장 파일 초기화:</nobr></size></color>",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3806",
+          "field": "resetHeaderText"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlotUI..ctor",
+          "key": "<color=red>RESET SAVE:",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c5f2e5ec9286",
+      "category": "저장 슬롯",
+      "en": "Red Outworld",
+      "ko": "붉은 외부 세계",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "Outworld.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-015203691a1b",
+      "category": "저장 슬롯",
+      "en": "HUB",
+      "ko": "허브",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "Hub.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-b8c75f412b12",
+      "category": "저장 슬롯",
+      "en": "Uncanny Streets",
+      "ko": "괴상한 거리",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "USBright.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-ab1e279eaca5",
+      "category": "저장 슬롯",
+      "en": "Uncanny Streets",
+      "ko": "괴상한 거리",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "USDark.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-8bed750a0e96",
+      "category": "저장 슬롯",
+      "en": "Purge Event",
+      "ko": "정화 이벤트",
+      "proposed_ko": "정화 행사",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "PurgeON.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-84be9de4a1f0",
+      "category": "저장 슬롯",
+      "en": "Core",
+      "ko": "코어",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "Core.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-8f1c32fea130",
+      "category": "저장 슬롯",
+      "en": "Lost Village",
+      "ko": "잃어버린 마을",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "LostVillage.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-3425646cd781",
+      "category": "저장 슬롯",
+      "en": "Broken Palace",
+      "ko": "부서진 궁전",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "RainbowRoad.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-ad9916919914",
+      "category": "저장 슬롯",
+      "en": "Bathroom",
+      "ko": "화장실",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "Bathroom.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-12910b1f4c2d",
+      "category": "저장 슬롯",
+      "en": "Smoke Room",
+      "ko": "연기의 방",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "Bathroom.entranceInformation[rainbowroad]"
+        }
+      ]
+    },
+    {
+      "id": "ui-f1ba83fbeba4",
+      "category": "저장 슬롯",
+      "en": "Outworld",
+      "ko": "외부 세계",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7151",
+          "field": "displayName",
+          "key": "D1Grey.defaultInformation"
+        }
+      ]
+    },
+    {
+      "id": "ui-3372bdaca5cd",
+      "category": "저장 슬롯",
+      "en": "Reset Mode",
+      "ko": "저장 파일 초기화",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlotUI.Awake",
+          "key": "Reset Mode",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-7eff73d3a9c0",
+      "category": "저장 슬롯",
+      "en": "Cancel Reset",
+      "ko": "초기화 모드 종료",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlotUI.Awake",
+          "key": "Cancel Reset",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-fe52f5471dbd",
+      "category": "저장 슬롯",
+      "en": "Select Save File:",
+      "ko": "저장 파일 선택:",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlotUI..ctor",
+          "key": "Select Save File:",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-8cdfb96c8254",
+      "category": "저장 슬롯",
+      "en": "{0}h {1}m {2}s\n",
+      "ko": "{0}시간 {1}분 {2}초\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.Refresh",
+          "key": "{0}h {1}m {2}s\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c91fd93ae5ea",
+      "category": "저장 슬롯",
+      "en": "(IN-GAME TIME)\n",
+      "ko": "(게임 시간)\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.Refresh",
+          "key": "(IN-GAME TIME)\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-1c7ee6cfbd0c",
+      "category": "저장 슬롯",
+      "en": "(PHYSICS TIME)\n",
+      "ko": "(시뮬레이션 시간)\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.Refresh",
+          "key": "(PHYSICS TIME)\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-8d1b29dea6c4",
+      "category": "저장 슬롯",
+      "en": "{0} Minute{1} Ago\n",
+      "ko": "{0}분 전\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.Refresh",
+          "key": "{0} Minute{1} Ago\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-7a3fd556905d",
+      "category": "저장 슬롯",
+      "en": "{0} Hour{1} Ago\n",
+      "ko": "{0}시간 전\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.Refresh",
+          "key": "{0} Hour{1} Ago\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-60a786dbefff",
+      "category": "저장 슬롯",
+      "en": "{0} Day{1} Ago\n",
+      "ko": "{0}일 전\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.Refresh",
+          "key": "{0} Day{1} Ago\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-939e2dc2ecd6",
+      "category": "저장 슬롯",
+      "en": "Begin New Save?",
+      "ko": "새 게임을 시작할까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestCreateSave",
+          "key": "Begin New Save?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-9a62b528cf25",
+      "category": "저장 슬롯",
+      "en": "Begin a new save file?",
+      "ko": "새 저장 파일을 만들고 게임을 시작합니다.",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestCreateSave",
+          "key": "Begin a new save file?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-d937762ae21b",
+      "category": "저장 슬롯",
+      "en": "Confirm",
+      "ko": "확인",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestCreateSave",
+          "key": "Confirm",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-496ecfb6f319",
+      "category": "저장 슬롯",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestCreateSave",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-1dfee83dbfc1",
+      "category": "저장 슬롯",
+      "en": "Reset Save File?",
+      "ko": "저장 파일을 초기화할까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestResetSave",
+          "key": "Reset Save File?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-95657646ad67",
+      "category": "저장 슬롯",
+      "en": "Are you sure you want to <color=#FF5C5C>reset</color> save file #{0}?\n\n",
+      "ko": "{0}번 저장 파일을 <color=#FF5C5C>초기화</color>할까요?\n\n",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestResetSave",
+          "key": "Are you sure you want to <color=#FF5C5C>reset</color> save file #{0}?\n\n",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-58ab2c952f47",
+      "category": "저장 슬롯",
+      "en": "<i><color=#F8DE7E>This action cannot be undone.</color><i>",
+      "ko": "<i><color=#F8DE7E>이 작업은 되돌릴 수 없습니다.</color></i>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestResetSave",
+          "key": "<i><color=#F8DE7E>This action cannot be undone.</color><i>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-74f5090be448",
+      "category": "저장 슬롯",
+      "en": "<color=#FF5C5C>Reset</color>",
+      "ko": "<color=#FF5C5C>초기화</color>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestResetSave",
+          "key": "<color=#FF5C5C>Reset</color>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c4cffdfaefb0",
+      "category": "저장 슬롯",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.RequestResetSave",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-511ddae1683e",
+      "category": "저장 슬롯",
+      "en": "Save File Completed",
+      "ko": "저장 파일의 플레이 완료",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.NotifyFinishedSave",
+          "key": "Save File Completed",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-aa4f07483a3a",
+      "category": "저장 슬롯",
+      "en": "This save file has reached the end of available content.\n\nPlease reset the save file to restart or come back later when there is more to explore.",
+      "ko": "이 저장 파일에서 이용할 수 있는 콘텐츠를 모두 완료했습니다.\n\n처음부터 플레이하려면 저장 파일을 초기화하세요. 새 콘텐츠가 추가되면 다시 이어서 플레이할 수 있습니다.",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.NotifyFinishedSave",
+          "key": "This save file has reached the end of available content.\n\nPlease reset the save file to restart or come back later when there is more to explore.",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-02b8c3b7268d",
+      "category": "저장 슬롯",
+      "en": "Continue",
+      "ko": "계속하기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlot.NotifyFinishedSave",
+          "key": "Continue",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-128e76e58fe1",
+      "category": "저장 슬롯",
+      "en": "<color=red>저장 파일 초기화:</color>",
+      "ko": "<color=red><size=82%><nobr>저장 파일 초기화:</nobr></size></color>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MenuSaveSlotUI..ctor",
+          "key": "<color=red>저장 파일 초기화:</color>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-0c86b6f2eb70",
+      "category": "초기 실행 안내",
+      "en": "Volume",
+      "ko": "음량",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "7972",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-858e9b003b27",
+      "category": "초기 실행 안내",
+      "en": "Confirm",
+      "ko": "확인",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8176",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-fa315922c978",
+      "category": "초기 실행 안내",
+      "en": "Gamma (Brightness)",
+      "ko": "감마 (밝기)",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8385",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-2f5e153ce11b",
+      "category": "초기 실행 안내",
+      "en": "Master Volume",
+      "ko": "전체 음량",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8963",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-9bedf8e7ca9a",
+      "category": "초기 실행 안내",
+      "en": "CAN YOU HEAR SOMETHING?\n<size=36>Adjust the slider until the volume is at a COMFORTABLE level…",
+      "ko": "무언가 들리나요?\n<size=36>듣기 편한 수준이 되도록 슬라이더로 볼륨을 조절하세요...",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9727",
+          "field": "volumeDescription",
+          "asset": "BootSettingsOverlay",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-59af3f0e430c",
+      "category": "초기 실행 안내",
+      "en": "GET YOUR EYES WORKING.\n<size=36>Adjust the slider until the face on the left is visible...",
+      "ko": "눈알을 굴려보세요.\n<size=36>맨 왼편의 얼굴이 보이도록 슬라이더로 밝기를 조절하세요.",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9727",
+          "field": "gammaDescription",
+          "asset": "BootSettingsOverlay",
+          "occurrence": 1
+        }
+      ]
+    },
+    {
+      "id": "ui-9b0969584ba1",
+      "category": "추가 콘텐츠",
+      "en": "Supporter Edition",
+      "ko": "서포터 에디션",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3283",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-fe2f38e6c47c",
+      "category": "추가 콘텐츠",
+      "en": "Return to Menu",
+      "ko": "메인 메뉴로",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3284",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-de1af2c1fe66",
+      "category": "추가 콘텐츠",
+      "en": "View Credits",
+      "ko": "제작진 보기",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3287",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-fa77e5badd7f",
+      "category": "추가 콘텐츠",
+      "en": "Find this Hourglass Dog to view this page!",
+      "ko": "이 페이지를 열려면 이 모래시계 멍멍이를 찾으세요!",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3236",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-f843b508eb43",
+      "category": "추가 콘텐츠",
+      "en": "Preview Content?",
+      "ko": "콘텐츠를 미리 볼까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnOverrideAccessAction",
+          "key": "Preview Content?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-4bd0b97ee5f8",
+      "category": "추가 콘텐츠",
+      "en": "Are you sure you want to preview the content before finding the secret?",
+      "ko": "비밀을 찾기 전에 콘텐츠를 미리 볼까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnOverrideAccessAction",
+          "key": "Are you sure you want to preview the content before finding the secret?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-0a85c731fc4f",
+      "category": "추가 콘텐츠",
+      "en": "View Anyways",
+      "ko": "그래도 보기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnOverrideAccessAction",
+          "key": "View Anyways",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c996434816bc",
+      "category": "추가 콘텐츠",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnOverrideAccessAction",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-03cca82960dd",
+      "category": "추가 콘텐츠",
+      "en": "Explore Bonus Files?",
+      "ko": "보너스 파일을 열까요?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnViewExtrasAction",
+          "key": "Explore Bonus Files?",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-07bebcb41ea5",
+      "category": "추가 콘텐츠",
+      "en": "The Supporter Edition includes bonus wallpapers, GIFs, and more. Would you like the view them now?\n\n<color=yellow>This will open your system's file manager.</color>",
+      "ko": "서포터 에디션에는 배경화면, GIF 등 보너스 파일이 들어 있습니다.\n지금 열어 볼까요?\n\n<color=yellow>파일 탐색기가 열립니다.</color>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnViewExtrasAction",
+          "key": "The Supporter Edition includes bonus wallpapers, GIFs, and more. Would you like the view them now?\n\n<color=yellow>This will open your system's file manager.</color>",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-2c8528fb0529",
+      "category": "추가 콘텐츠",
+      "en": "Open",
+      "ko": "열기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnViewExtrasAction",
+          "key": "Open",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-4cb444a38f1d",
+      "category": "추가 콘텐츠",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OnViewExtrasAction",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-e9e4d1c8e075",
+      "category": "추가 콘텐츠",
+      "en": "An Error Occurred",
+      "ko": "오류가 발생했습니다",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OpenExtrasDirectory",
+          "key": "An Error Occurred",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-fe93bc728271",
+      "category": "추가 콘텐츠",
+      "en": "An unknown error occurred trying to view files. Please try again later.",
+      "ko": "파일을 여는 중 알 수 없는 오류가 발생했습니다.\n나중에 다시 시도해 주세요.",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OpenExtrasDirectory",
+          "key": "An unknown error occurred trying to view files. Please try again later.",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-a07b988bc45f",
+      "category": "추가 콘텐츠",
+      "en": "Bonus Files Missing",
+      "ko": "보너스 파일을 찾을 수 없습니다",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OpenExtrasDirectory",
+          "key": "Bonus Files Missing",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-60823c2d46f9",
+      "category": "추가 콘텐츠",
+      "en": "Validate your DLC installation and try again later.",
+      "ko": "DLC 설치 상태를 확인한 뒤 다시 시도해 주세요.",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.OpenExtrasDirectory",
+          "key": "Validate your DLC installation and try again later.",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c2c23d61f8c2",
+      "category": "추가 콘텐츠",
+      "en": "Preview Content",
+      "ko": "콘텐츠 미리 보기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.<Awake>g__InitializeActionEmitter|30_1",
+          "key": "Preview Content",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-cd6429014033",
+      "category": "추가 콘텐츠",
+      "en": "View Bonus Files",
+      "ko": "보너스 파일 보기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.<Awake>g__InitializeActionEmitter|30_1",
+          "key": "View Bonus Files",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-32cc1c8f3a89",
+      "category": "추가 콘텐츠",
+      "en": "Continue",
+      "ko": "계속하기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.<OpenExtrasDirectory>g__DisplayError|39_0",
+          "key": "Continue",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-ffb6de048588",
+      "category": "추가 콘텐츠",
+      "en": "Cancel",
+      "ko": "취소",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.SupporterContentMenu.<OpenExtrasDirectory>g__DisplayError|39_0",
+          "key": "Cancel",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-3e708cc40db3",
+      "category": "추가 콘텐츠",
+      "en": "Thank You for Supporting Dream BBQ!",
+      "ko": "Dream BBQ를 후원해 주셔서 감사합니다!",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3774",
+          "field": "hasSupporterTitle"
+        }
+      ]
+    },
+    {
+      "id": "ui-8b4a994891de",
+      "category": "추가 콘텐츠",
+      "en": "Here you'll find behind-the-scenes content from this game's development, unlockable by finding \n<color=yellow>Hourglass Dogs</color> throughout the game.\n\n<color=yellow><i>This contains spoilers for the contents of Chapter 1.</i></color>",
+      "ko": "게임 곳곳의 <color=yellow>모래시계 멍멍이</color>를 찾으면 개발 뒷이야기를 열어 볼 수 있습니다.\n\n<color=yellow><i>챕터 1의 스포일러가 포함되어 있습니다.</i></color>",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3774",
+          "field": "hasSupporterDescription"
+        }
+      ]
+    },
+    {
+      "id": "ui-3e6dbf170e88",
+      "category": "추가 콘텐츠",
+      "en": "Content Unavailable",
+      "ko": "콘텐츠를 열 수 없습니다",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3774",
+          "field": "contentUnloadedTitle"
+        }
+      ]
+    },
+    {
+      "id": "ui-bc8be999e2f4",
+      "category": "추가 콘텐츠",
+      "en": "An error occurred loading the supporter edition content. Ensure the content has been downloaded and try again later.",
+      "ko": "서포터 에디션 콘텐츠를 불러오지 못했습니다.\n다운로드 상태를 확인한 뒤 다시 시도해 주세요.",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3774",
+          "field": "contentUnloadedDescription"
+        }
+      ]
+    },
+    {
+      "id": "ui-0b3005e0cee1",
+      "category": "추가 콘텐츠",
+      "en": "Supporter Edition Required",
+      "ko": "서포터 에디션이 필요합니다",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3774",
+          "field": "nonSupporterTitle"
+        }
+      ]
+    },
+    {
+      "id": "ui-468c33f616b8",
+      "category": "추가 콘텐츠",
+      "en": "This content requires ownership of the \n\"Supporter Edition\"",
+      "ko": "이 콘텐츠를 보려면\n서포터 에디션이 필요합니다.",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3774",
+          "field": "nonSupporterDescription"
+        }
+      ]
+    },
+    {
+      "id": "ui-ef9c2b5bd3f5",
+      "category": "추가 콘텐츠",
+      "en": "Thank You for Supporting Dream BBQ!",
+      "ko": "Dream BBQ를 후원해 주셔서 감사합니다!",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup..ctor",
+          "key": "Thank You for Supporting Dream BBQ!",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-62cf30abd22a",
+      "category": "추가 콘텐츠",
+      "en": "Content Unavailable",
+      "ko": "콘텐츠를 열 수 없습니다",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup..ctor",
+          "key": "Content Unavailable",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c773be73df1f",
+      "category": "추가 콘텐츠",
+      "en": "An error occurred loading the supporter edition content. Ensure the content has been downloaded and try again later.",
+      "ko": "서포터 에디션 콘텐츠를 불러오지 못했습니다.\n다운로드 상태를 확인한 뒤 다시 시도해 주세요.",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup..ctor",
+          "key": "An error occurred loading the supporter edition content. Ensure the content has been downloaded and try again later.",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-4ae9fc487ac6",
+      "category": "추가 콘텐츠",
+      "en": "Supporter Edition Required",
+      "ko": "서포터 에디션이 필요합니다",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup..ctor",
+          "key": "Supporter Edition Required",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-e25be5935cd4",
+      "category": "추가 콘텐츠",
+      "en": "Thank you for purchasing the \"Supporter Edition\"!",
+      "ko": "서포터 에디션을 구매해 주셔서 감사합니다!",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup..ctor",
+          "key": "Thank you for purchasing the \"Supporter Edition\"!",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-2fbb65a6b15d",
+      "category": "추가 콘텐츠",
+      "en": "This content requires ownership of the \"Supporter Edition\"",
+      "ko": "이 콘텐츠를 보려면\n서포터 에디션이 필요합니다.",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup..ctor",
+          "key": "This content requires ownership of the \"Supporter Edition\"",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-6537252e5663",
+      "category": "추가 콘텐츠",
+      "en": "View Store",
+      "ko": "상점 보기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup.AttemptToDisplayPopup",
+          "key": "View Store",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-7fd4f18cd751",
+      "category": "추가 콘텐츠",
+      "en": "Return",
+      "ko": "돌아가기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup.AttemptToDisplayPopup",
+          "key": "Return",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-003227a14fc2",
+      "category": "추가 콘텐츠",
+      "en": "Continue",
+      "ko": "계속하기",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.MainMenuSupporterPopup.AttemptToDisplayPopup",
+          "key": "Continue",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-bdd4af197c21",
+      "category": "추가 콘텐츠",
+      "en": "Dog ??",
+      "ko": "멍멍이 ??",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog ??",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-a9fd731dc332",
+      "category": "추가 콘텐츠",
+      "en": "Dog 01?",
+      "ko": "멍멍이 01?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 01?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-75971011fe74",
+      "category": "추가 콘텐츠",
+      "en": "Dog 02?",
+      "ko": "멍멍이 02?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 02?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-026899020cb2",
+      "category": "추가 콘텐츠",
+      "en": "Dog 03?",
+      "ko": "멍멍이 03?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 03?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-856fcbdb9f95",
+      "category": "추가 콘텐츠",
+      "en": "Dog 04?",
+      "ko": "멍멍이 04?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 04?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-c3f9b04bc75b",
+      "category": "추가 콘텐츠",
+      "en": "Dog 05?",
+      "ko": "멍멍이 05?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 05?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-112580ce6d76",
+      "category": "추가 콘텐츠",
+      "en": "Dog 06?",
+      "ko": "멍멍이 06?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 06?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-7bfa390d0c9d",
+      "category": "추가 콘텐츠",
+      "en": "Dog 07?",
+      "ko": "멍멍이 07?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 07?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-446eaeecd5ff",
+      "category": "추가 콘텐츠",
+      "en": "Dog 08?",
+      "ko": "멍멍이 08?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 08?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-0b6e4e7a87a8",
+      "category": "추가 콘텐츠",
+      "en": "Dog 09?",
+      "ko": "멍멍이 09?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 09?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-540b2cebd5c1",
+      "category": "추가 콘텐츠",
+      "en": "Dog 10?",
+      "ko": "멍멍이 10?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 10?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-51595c9ea558",
+      "category": "추가 콘텐츠",
+      "en": "Dog 11?",
+      "ko": "멍멍이 11?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 11?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-738ab8814d76",
+      "category": "추가 콘텐츠",
+      "en": "Dog 12?",
+      "ko": "멍멍이 12?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 12?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-9e849275c74b",
+      "category": "추가 콘텐츠",
+      "en": "Dog 13?",
+      "ko": "멍멍이 13?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 13?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-da401d88f7e8",
+      "category": "추가 콘텐츠",
+      "en": "Dog 14?",
+      "ko": "멍멍이 14?",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateCollection",
+          "key": "Dog 14?",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.SupporterContentCollection.Title"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-8d23e91c29df",
+      "category": "컷신·통화 조작",
+      "en": "Resume",
+      "ko": "<nobr>재개</nobr>",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8642",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-29719dd94202",
+      "category": "컷신·통화 조작",
+      "en": "Skip",
+      "ko": "건너뛰기",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9720",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-2d642286285b",
+      "category": "컷신·통화 조작",
+      "en": "Skip",
+      "ko": "건너뛰기",
+      "locations": [
+        {
+          "file": "level11",
+          "path_id": "14854",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-c572105e240c",
+      "category": "컷신·통화 조작",
+      "en": "Skip",
+      "ko": "<nobr>건너뛰기</nobr>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.DialogueSkipperOverlay.GetSkipCandidate",
+          "key": "Skip",
+          "role": "literal",
+          "stored_ko": "건너뛰기"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateSkip",
+          "key": "건너뛰기",
+          "role": "display_lookup",
+          "input": "건너뛰기",
+          "hook": "JoelG.ENA4.UI.DialogueSkipperOverlay.Open"
+        }
+      ]
+    },
+    {
+      "id": "ui-95d720d38e08",
+      "category": "컷신·통화 조작",
+      "en": "Unskippable",
+      "ko": "건너뛸 수 없음",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.DialogueSkipperOverlay.GetSkipCandidate",
+          "key": "Unskippable",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-90e034abeda1",
+      "category": "컷신·통화 조작",
+      "en": "Hang Up",
+      "ko": "<size=85%><nobr>전화 끊기</nobr></size>",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateSkip",
+          "key": "Hang Up",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.UI.DialogueSkipperOverlay.Open"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-f073e1f3db03",
+      "category": "타이틀",
+      "en": "Press any key to continue...",
+      "ko": "아무 키나 눌러 계속하세요…",
+      "locations": [
+        {
+          "file": "level2",
+          "path_id": "3243",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-42cc42c689a9",
+      "category": "플레이 중 알림",
+      "en": "Saving...",
+      "ko": "저장 중…",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "9685",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-f91e069d7139",
+      "category": "플레이 중 알림",
+      "en": "JOB STARTED",
+      "ko": "의뢰 시작",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.SaveDataPlayerQuestData.ActivateQuest",
+          "key": "JOB STARTED",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-c4490abdeb05",
+      "category": "플레이 중 알림",
+      "en": "JOB UPDATED",
+      "ko": "의뢰 갱신",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.SaveDataPlayerQuestData.SetObjectiveProgress",
+          "key": "JOB UPDATED",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-d2c464910bdd",
+      "category": "플레이 중 알림",
+      "en": "JOB COMPLETE",
+      "ko": "의뢰 완료",
+      "locations": [
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.SaveDataPlayerQuestData.CompleteQuest",
+          "key": "JOB COMPLETE",
+          "role": "literal"
+        }
+      ]
+    },
+    {
+      "id": "ui-3d28b4a80a1b",
+      "category": "플레이 중 입력 안내",
+      "en": "View Job Listings",
+      "ko": "의뢰 목록",
+      "locations": [
+        {
+          "file": "level1",
+          "path_id": "36603",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level10",
+          "path_id": "1876",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level11",
+          "path_id": "15509",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level3",
+          "path_id": "12886",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level4",
+          "path_id": "30886",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level5",
+          "path_id": "27613",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level6",
+          "path_id": "408",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level7",
+          "path_id": "2010",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level8",
+          "path_id": "13784",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "level9",
+          "path_id": "6409",
+          "field": "inputActions[].description",
+          "key": "View Job Listings",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "View Job Listings",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-e92b38333093",
+      "category": "플레이 중 입력 안내",
+      "en": "Swap Tools",
+      "ko": "도구 바꾸기",
+      "locations": [
+        {
+          "file": "level1",
+          "path_id": "36603",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level10",
+          "path_id": "1876",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level11",
+          "path_id": "15509",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level3",
+          "path_id": "12886",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level4",
+          "path_id": "30886",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level5",
+          "path_id": "27613",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level6",
+          "path_id": "408",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level7",
+          "path_id": "2010",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level8",
+          "path_id": "13784",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "level9",
+          "path_id": "6409",
+          "field": "inputActions[].description",
+          "key": "Swap Tools",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "Swap Tools",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-43425b1d9f6e",
+      "category": "플레이 중 입력 안내",
+      "en": "Move Those Legs!",
+      "ko": "움직여 봐!",
+      "locations": [
+        {
+          "file": "level1",
+          "path_id": "36603",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level10",
+          "path_id": "1876",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level11",
+          "path_id": "15509",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level3",
+          "path_id": "12886",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level4",
+          "path_id": "30886",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level5",
+          "path_id": "27613",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level6",
+          "path_id": "408",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level7",
+          "path_id": "2010",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level8",
+          "path_id": "13784",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "level9",
+          "path_id": "6409",
+          "field": "inputActions[].description",
+          "key": "Move Those Legs!",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "Move Those Legs!",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-5557257f5165",
+      "category": "플레이 중 입력 안내",
+      "en": "Look Around",
+      "ko": "둘러보기",
+      "locations": [
+        {
+          "file": "level1",
+          "path_id": "36603",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level10",
+          "path_id": "1876",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level11",
+          "path_id": "15509",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level3",
+          "path_id": "12886",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level4",
+          "path_id": "30886",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level5",
+          "path_id": "27613",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level6",
+          "path_id": "408",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level7",
+          "path_id": "2010",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level8",
+          "path_id": "13784",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "level9",
+          "path_id": "6409",
+          "field": "inputActions[].description",
+          "key": "Look Around",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "Look Around",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-62501967ed43",
+      "category": "플레이 중 입력 안내",
+      "en": "Sprint",
+      "ko": "달리기",
+      "locations": [
+        {
+          "file": "level1",
+          "path_id": "36603",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level10",
+          "path_id": "1876",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level11",
+          "path_id": "15509",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level3",
+          "path_id": "12886",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level4",
+          "path_id": "30886",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level5",
+          "path_id": "27613",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level6",
+          "path_id": "408",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level7",
+          "path_id": "2010",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level8",
+          "path_id": "13784",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "level9",
+          "path_id": "6409",
+          "field": "inputActions[].description",
+          "key": "Sprint",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "Sprint",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-bef4a20b26f9",
+      "category": "플레이 중 입력 안내",
+      "en": "Crouch",
+      "ko": "웅크리기",
+      "locations": [
+        {
+          "file": "level4",
+          "path_id": "30741",
+          "field": "inputActions[].description",
+          "key": "Crouch",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "Crouch",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-70cb16bc567d",
+      "category": "플레이 중 입력 안내",
+      "en": "Recall (Hold)",
+      "ko": "회수 (길게 누르기)",
+      "locations": [
+        {
+          "file": "sharedassets1.assets",
+          "path_id": "422",
+          "field": "inputActions[].description",
+          "key": "Recall (Hold)",
+          "role": "source_value"
+        },
+        {
+          "file": "sharedassets7.assets",
+          "path_id": "347",
+          "field": "inputActions[].description",
+          "key": "Recall (Hold)",
+          "role": "source_value"
+        },
+        {
+          "file": "Managed/JoelG.ENA4.dll",
+          "symbol": "JoelG.ENA4.UI.KoreanOptionsText.TranslateGuide",
+          "key": "Recall (Hold)",
+          "role": "display_lookup",
+          "hook": "JoelG.ENA4.InputGuide.InputAction.Description"
+        }
+      ],
+      "kind": "display_lookup"
+    },
+    {
+      "id": "ui-ea4b905a8d82",
+      "category": "확인 창",
+      "en": "Cancel\n",
+      "ko": "취소\n",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "8990",
+          "field": "m_text"
+        }
+      ]
+    },
+    {
+      "id": "ui-e09b0c7636cc",
+      "category": "확인 창",
+      "en": "Confirm",
+      "ko": "확인",
+      "locations": [
+        {
+          "file": "resources.assets",
+          "path_id": "10130",
+          "field": "m_text"
+        }
+      ]
+    }
+  ]
+}

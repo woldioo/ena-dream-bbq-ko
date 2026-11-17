@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)][string]$ManualZip,
     [string]$OutputDirectory = (Join-Path (Split-Path -Parent $PSScriptRoot) 'dist')
@@ -11,7 +11,7 @@ $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 if (!(Test-Path -LiteralPath $compiler)) {
     $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework\v4.0.30319\csc.exe'
 }
-if (!(Test-Path -LiteralPath $compiler)) { throw 'The .NET Framework C# compiler was not found.' }
+if (!(Test-Path -LiteralPath $compiler)) { throw '.NET Framework C# 컴파일러를 찾을 수 없습니다.' }
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $work = Join-Path ([IO.Path]::GetTempPath()) ('ena-ko-build-' + [Guid]::NewGuid().ToString('N'))
@@ -21,7 +21,7 @@ try {
     $expected = @{}
     foreach ($line in [IO.File]::ReadAllLines($manifest)) {
         $columns = $line.Split([char]9)
-        if ($columns.Count -lt 3) { throw 'Invalid patch manifest' }
+        if ($columns.Count -lt 3) { throw '패치 매니페스트 형식이 올바르지 않습니다.' }
         $expected.Add(('ENA-4-DreamBBQ_Data/' + $columns[0]), $columns[1])
     }
 
@@ -32,7 +32,7 @@ try {
             if (!$entry.Name) { continue }
             $name = $entry.FullName.Replace('\', '/')
             if (!$expected.ContainsKey($name) -or $seen.ContainsKey($name)) {
-                throw "Unexpected archive entry: $name"
+                throw "ZIP에 예상하지 않은 파일이 있거나 같은 경로가 중복됩니다. 대상: $name"
             }
             $seen.Add($name, 1)
             $target = Join-Path $stage ($name.Replace('/', '\'))
@@ -43,10 +43,10 @@ try {
                 try { $source.CopyTo($output) } finally { $output.Dispose() }
             } finally { $source.Dispose() }
             if ((Get-FileHash -LiteralPath $target).Hash -ine $expected[$name]) {
-                throw "SHA-256 mismatch: $name"
+                throw "파일의 SHA-256이 매니페스트와 일치하지 않습니다. 대상: $name"
             }
         }
-        if ($seen.Count -ne $expected.Count) { throw 'The archive does not contain all patch files.' }
+        if ($seen.Count -ne $expected.Count) { throw 'ZIP에 필요한 패치 파일이 모두 들어 있지 않습니다.' }
     } finally { $archive.Dispose() }
 
     Copy-Item -LiteralPath $manifest -Destination (Join-Path $stage 'manifest.txt')
@@ -55,7 +55,7 @@ try {
     New-Item -ItemType Directory -Force -Path $OutputDirectory | Out-Null
     $output = Join-Path (Resolve-Path -LiteralPath $OutputDirectory).Path 'ENA-Dream-BBQ-KO-Setup-v1.1.exe'
     & $compiler /nologo /target:winexe /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll ("/resource:" + $zip + ",EnaKo.Payload") ("/out:" + $output) (Join-Path $PSScriptRoot 'Installer.cs')
-    if ($LASTEXITCODE -ne 0) { throw "Compiler exited with $LASTEXITCODE" }
+    if ($LASTEXITCODE -ne 0) { throw "설치기를 빌드하지 못했습니다. 컴파일러 종료 코드: $LASTEXITCODE" }
     Get-Item -LiteralPath $output
 } finally {
     $parent = [IO.Path]::GetFullPath([IO.Path]::GetTempPath()).TrimEnd([char]92) + [char]92
