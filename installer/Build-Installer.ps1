@@ -1,12 +1,16 @@
 ﻿[CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)][string]$ManualZip,
-    [string]$OutputDirectory = (Join-Path (Split-Path -Parent $PSScriptRoot) 'dist')
+    [string]$OutputDirectory,
+    [string]$PatchManifest,
+    [ValidatePattern('^\d+\.\d+(?:\.\d+)?(?:-[a-zA-Z0-9][a-zA-Z0-9.-]*)?$')][string]$PatchVersion = '1.1.1'
 )
 
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
-$manifest = Join-Path $repo 'patch\manifest.tsv'
+if (!$OutputDirectory) { $OutputDirectory = Join-Path $repo 'dist' }
+if (!$PatchManifest) { $PatchManifest = Join-Path $repo 'patch\manifest.tsv' }
+$manifest = (Resolve-Path -LiteralPath $PatchManifest).Path
 $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 if (!(Test-Path -LiteralPath $compiler)) {
     $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework\v4.0.30319\csc.exe'
@@ -53,8 +57,10 @@ try {
     $zip = Join-Path $work 'payload.zip'
     [IO.Compression.ZipFile]::CreateFromDirectory($stage, $zip)
     New-Item -ItemType Directory -Force -Path $OutputDirectory | Out-Null
-    $output = Join-Path (Resolve-Path -LiteralPath $OutputDirectory).Path 'ENA-Dream-BBQ-KO-Setup-v1.1.1.exe'
-    & $compiler /nologo /target:winexe /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll ("/resource:" + $zip + ",EnaKo.Payload") ("/out:" + $output) (Join-Path $PSScriptRoot 'Installer.cs')
+    $output = Join-Path (Resolve-Path -LiteralPath $OutputDirectory).Path "ENA-Dream-BBQ-KO-Setup-v$PatchVersion.exe"
+    $versionSource = Join-Path $work 'PatchBuildInfo.cs'
+    [IO.File]::WriteAllText($versionSource, ('internal static class PatchBuildInfo { public const string Version = "' + $PatchVersion + '"; }'))
+    & $compiler /nologo /target:winexe /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll ("/resource:" + $zip + ",EnaKo.Payload") ("/out:" + $output) (Join-Path $PSScriptRoot 'Installer.cs') $versionSource
     if ($LASTEXITCODE -ne 0) { throw "설치기를 빌드하지 못했습니다. 컴파일러 종료 코드: $LASTEXITCODE" }
     Get-Item -LiteralPath $output
 } finally {

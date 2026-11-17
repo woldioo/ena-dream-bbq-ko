@@ -2107,20 +2107,6 @@
       ]
     },
     {
-      "id": "ui-128e76e58fe1",
-      "category": "저장 슬롯",
-      "en": "<color=red>저장 파일 초기화:</color>",
-      "ko": "<color=red><size=82%><nobr>저장 파일 초기화:</nobr></size></color>",
-      "locations": [
-        {
-          "file": "Managed/JoelG.ENA4.dll",
-          "symbol": "JoelG.ENA4.UI.MenuSaveSlotUI..ctor",
-          "key": "<color=red>저장 파일 초기화:</color>",
-          "role": "literal"
-        }
-      ]
-    },
-    {
       "id": "ui-0c86b6f2eb70",
       "category": "초기 실행 안내",
       "en": "Volume",
