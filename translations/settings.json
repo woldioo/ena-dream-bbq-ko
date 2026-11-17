@@ -1,0 +1,1976 @@
+[
+  {
+    "id": "option-7234-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Gamepad Symbols",
+    "ko": "게임패드 아이콘"
+  },
+  {
+    "id": "option-7234-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Changes displayed symbol set for controller inputs.",
+    "ko": "컨트롤러 입력에 표시되는 아이콘 세트를 변경합니다."
+  },
+  {
+    "id": "option-7424-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Control Display",
+    "ko": "조작 표시"
+  },
+  {
+    "id": "option-7424-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which affect the way control guides are previewed.",
+    "ko": "조작 미리 보기 방식에 영향을 주는 설정"
+  },
+  {
+    "id": "option-7474-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Quality",
+    "ko": "그래픽 품질"
+  },
+  {
+    "id": "option-7474-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which affect the quality of appearance",
+    "ko": "외형 품질에 영향을 주는 설정"
+  },
+  {
+    "id": "option-7514-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Vibration Strength",
+    "ko": "진동 세기"
+  },
+  {
+    "id": "option-7514-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Controls the intensity of controller vibrations.",
+    "ko": "컨트롤러 진동 세기를 조절합니다."
+  },
+  {
+    "id": "option-7580-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Screen Shake Strength",
+    "ko": "화면 흔들림 강도"
+  },
+  {
+    "id": "option-7580-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Controls the strength of most screen shake effects.",
+    "ko": "화면 흔들림 효과 강도를 조절합니다."
+  },
+  {
+    "id": "option-7655-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Movement",
+    "ko": "움직임"
+  },
+  {
+    "id": "option-7655-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which impact player movement",
+    "ko": "플레이어 움직임에 영향을 주는 설정"
+  },
+  {
+    "id": "option-7701-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Master Volume",
+    "ko": "마스터 볼륨"
+  },
+  {
+    "id": "option-7701-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the volume level of <b>all</b> audio.",
+    "ko": "<b>모든</b> 오디오의 음량을 조절합니다."
+  },
+  {
+    "id": "option-7729-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Save Duration Type",
+    "ko": "저장 기간 표기"
+  },
+  {
+    "id": "option-7729-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the type of save duration displayed in save select screen.",
+    "ko": "세이브 선택창에 표시되는 저장 기간 형식을 설정합니다."
+  },
+  {
+    "id": "option-7736-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Horizontal Sensitivity",
+    "ko": "수평 감도"
+  },
+  {
+    "id": "option-7736-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts camera's horizontal look strength (left, right). Larger values move the camera a greater distance faster.",
+    "ko": "카메라 가로 보기 강도(좌, 우)를 조절합니다.\n값이 클수록 카메라가 더 빠르고 멀리 움직입니다."
+  },
+  {
+    "id": "option-7748-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Gamepad Vibration",
+    "ko": "게임패드 진동"
+  },
+  {
+    "id": "option-7748-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Changes when vibration occurs on supported controller devices.",
+    "ko": "지원되는 컨트롤러 기기에서 진동이 발생하는 시점을 변경합니다."
+  },
+  {
+    "id": "option-7797-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Disable Tool Sway",
+    "ko": "도구 흔들림 비활성화"
+  },
+  {
+    "id": "option-7797-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Removes certain motions on tools caused by player movement.",
+    "ko": "플레이어 움직임으로 인한 도구의 움직임을 제거합니다."
+  },
+  {
+    "id": "option-7806-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Skip Speed",
+    "ko": "건너뛰기 속도"
+  },
+  {
+    "id": "option-7806-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts how quickly dialogue and cutscene interactions can be advanced.",
+    "ko": "대화 및 컷신 상호작용을 건너뛰는 속도를 조절합니다."
+  },
+  {
+    "id": "option-8066-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Sprint Field of View Modifier",
+    "ko": "달리기 시야각 조절"
+  },
+  {
+    "id": "option-8066-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the field of view displayed when sprinting. A value of zero causes no camera changes.",
+    "ko": "달리기 시 변화하는 시야각을 조절합니다.\n값이 0이면 카메라 변화가 없습니다."
+  },
+  {
+    "id": "option-8134-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Pause on Disconnect",
+    "ko": "연결 끊김 시 일시정지"
+  },
+  {
+    "id": "option-8134-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Automatically pauses the game when a controller is disconnected.",
+    "ko": "컨트롤러 연결이 끊기면 게임을 자동으로 일시 중지합니다."
+  },
+  {
+    "id": "option-8151-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Window Mode",
+    "ko": "창 모드"
+  },
+  {
+    "id": "option-8151-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Toggles between displaying the game in fullscreen (borderless) or as a window.",
+    "ko": "게임을 전체 화면(테두리 없음) 또는 창 모드로 표시하도록 전환합니다."
+  },
+  {
+    "id": "option-8163-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Invert Horizontal",
+    "ko": "수평 반전"
+  },
+  {
+    "id": "option-8163-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Inverts horizontal look input.",
+    "ko": "좌우 시점 조작 방향을 반전합니다."
+  },
+  {
+    "id": "option-8298-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Volume Levels",
+    "ko": "음량 레벨"
+  },
+  {
+    "id": "option-8298-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which affect the volume levels of game audio.",
+    "ko": "게임 오디오 음량에 영향을 주는 설정"
+  },
+  {
+    "id": "option-8307-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Font Override",
+    "ko": "폰트 변경"
+  },
+  {
+    "id": "option-8307-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Replaces pixelated font with a more legible font.\n\n<color=red>Beware</color>: Some text is not adjusted and those that are may be presented incorrectly.",
+    "ko": "픽셀화된 글꼴을 더 읽기 쉬운 글꼴로 대체합니다.\n\n<color=red>본 한국어 패치는 지원하지 않는 기능입니다.</color>"
+  },
+  {
+    "id": "option-8318-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Character Volume",
+    "ko": "캐릭터 대사 음량"
+  },
+  {
+    "id": "option-8318-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the volume level of character dialogue.",
+    "ko": "캐릭터 대사의 음량을 조절합니다."
+  },
+  {
+    "id": "option-8320-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Toggle Crouch",
+    "ko": "웅크리기 토글"
+  },
+  {
+    "id": "option-8320-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Activates crouch by tapping the input instead of holding it.",
+    "ko": "키를 길게 누르는 대신 한 번 눌러 웅크리기를 활성화합니다."
+  },
+  {
+    "id": "option-8337-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Text Size",
+    "ko": "글자 크기"
+  },
+  {
+    "id": "option-8337-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the size of some on screen text elements.",
+    "ko": "화면의 일부 텍스트 요소 크기를 조절합니다."
+  },
+  {
+    "id": "option-8357-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Vertical Sync",
+    "ko": "수직 동기화"
+  },
+  {
+    "id": "option-8357-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Uses vertical sync to match display refresh rate. May cause input latency.",
+    "ko": "수직 동기화를 사용하여 디스플레이 주사율을 맞춥니다.\n입력 지연이 발생할 수 있습니다."
+  },
+  {
+    "id": "option-8443-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Dialogue",
+    "ko": "대사"
+  },
+  {
+    "id": "option-8443-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which impact dialogue and cutscene systems",
+    "ko": "대화 및 컷신 시스템에 영향을 주는 설정"
+  },
+  {
+    "id": "option-8456-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Other",
+    "ko": "기타"
+  },
+  {
+    "id": "option-8456-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Other input related settings",
+    "ko": "기타 입력 관련 설정"
+  },
+  {
+    "id": "option-8522-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Reverse Log Direction",
+    "ko": "대화 기록 순서 반전"
+  },
+  {
+    "id": "option-8522-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Reverses the order of dialogue history.",
+    "ko": "대화 기록 순서를 반대로 바꿉니다."
+  },
+  {
+    "id": "option-8592-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Toggle Sprint",
+    "ko": "달리기 토글"
+  },
+  {
+    "id": "option-8592-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Activates sprint by tapping the input instead of holding it.",
+    "ko": "키를 길게 누르는 대신 한 번 눌러 달리기를 활성화합니다."
+  },
+  {
+    "id": "option-8620-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Resolution",
+    "ko": "해상도"
+  },
+  {
+    "id": "option-8620-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which affect the way the game is displayed.",
+    "ko": "게임 표시 방식에 영향을 주는 설정"
+  },
+  {
+    "id": "option-8687-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Invert Vertical",
+    "ko": "수직 반전"
+  },
+  {
+    "id": "option-8687-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Inverts vertical look input.",
+    "ko": "상하 시점 조작 방향을 반전합니다."
+  },
+  {
+    "id": "option-8729-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Vertical Sensitivity",
+    "ko": "수직 감도"
+  },
+  {
+    "id": "option-8729-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts camera’s vertical look strength (up, down). Larger values move the camera a greater distance faster.",
+    "ko": "카메라 세로 보기 강도(상, 하)를 조절합니다.\n값이 클수록 카메라가 더 빠르고 멀리 움직입니다."
+  },
+  {
+    "id": "option-8819-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Music Volume",
+    "ko": "음악 음량"
+  },
+  {
+    "id": "option-8819-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the volume level of music.",
+    "ko": "음악 음량을 조절합니다."
+  },
+  {
+    "id": "option-8831-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Field of View",
+    "ko": "시야각"
+  },
+  {
+    "id": "option-8831-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the base field of view in degrees. Larger values display a greater camera area.",
+    "ko": "기본 시야각(도 단위)을 조절합니다.\n값이 클수록 더 넓은 카메라 영역을 표시합니다."
+  },
+  {
+    "id": "option-8860-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Show Crosshair",
+    "ko": "조준점 표시"
+  },
+  {
+    "id": "option-8860-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Displays a small dot at the center of the screen to assist with aiming.",
+    "ko": "조준을 돕기 위해 화면 중앙에 작은 점을 표시합니다."
+  },
+  {
+    "id": "option-8867-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Focus Audio on Dialogue",
+    "ko": "대화 오디오 집중"
+  },
+  {
+    "id": "option-8867-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Reduces the volume of music and sound effects during dialogue.",
+    "ko": "대화 중 음악 및 음향 효과의 음량을 줄입니다."
+  },
+  {
+    "id": "option-8997-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Focus Mode Strength",
+    "ko": "집중 모드 강도"
+  },
+  {
+    "id": "option-8997-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts how far the camera zooms in when focusing.",
+    "ko": "집중 모드에서 카메라가 확대되는 정도를 조절합니다."
+  },
+  {
+    "id": "option-9087-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Other",
+    "ko": "기타"
+  },
+  {
+    "id": "option-9087-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Other video settings that don't fit into other categories",
+    "ko": "기타 입력 관련 설정"
+  },
+  {
+    "id": "option-9169-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Video Clip Quality",
+    "ko": "비디오 클립 품질"
+  },
+  {
+    "id": "option-9169-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Affects the fidelity of most on screen video clips. Select \"Low\" if your game delays while playing \"Standard\" quality.\n\n<color=red>Beware</color>: Low quality videos have noticable defects.",
+    "ko": "화면에 나오는 대부분의 동영상 화질에 영향을 줍니다.\n'표준' 품질 재생 중 게임에 지연이 있다면 '낮음'을 선택하세요.\n\n<color=red>주의</color>: 낮은 품질의 동영상에는 눈에 띄는 결함이 있습니다."
+  },
+  {
+    "id": "option-9210-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Allow Hold in QTE",
+    "ko": "QTE 길게 누르기 허용"
+  },
+  {
+    "id": "option-9210-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Holding the input in rapid press prompts will repeat the input automatically.",
+    "ko": "버튼 연타가 필요한 상황에서 입력을 누르고 있으면 자동으로 입력이 반복됩니다."
+  },
+  {
+    "id": "option-9229-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Show Input Guides",
+    "ko": "입력 가이드 표시"
+  },
+  {
+    "id": "option-9229-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Changes how often all input tutorials are shown on the screen.",
+    "ko": "입력 가이드가 화면에 표시되는 빈도를 변경합니다."
+  },
+  {
+    "id": "option-9280-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Disable Sprint On Stop",
+    "ko": "정지 시 달리기 해제"
+  },
+  {
+    "id": "option-9280-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Automatically cancels sprint when not moving.",
+    "ko": "움직이지 않을 때 달리기를 자동으로 취소합니다."
+  },
+  {
+    "id": "option-9297-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Use Quick UI Animations",
+    "ko": "빠른 UI 애니메이션 사용"
+  },
+  {
+    "id": "option-9297-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Increases the speed of some menu animations.",
+    "ko": "일부 메뉴 애니메이션 속도를 높입니다."
+  },
+  {
+    "id": "option-9341-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Screen Vignette",
+    "ko": "화면 비네트"
+  },
+  {
+    "id": "option-9341-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Darkens the edges of the game's screen.",
+    "ko": "화면 가장자리를 어둡게 합니다."
+  },
+  {
+    "id": "option-9354-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Other",
+    "ko": "기타"
+  },
+  {
+    "id": "option-9354-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Other settings which alter game behavior",
+    "ko": "기타 입력 관련 설정"
+  },
+  {
+    "id": "option-9410-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Mute in Background",
+    "ko": "백그라운드에서 음소거"
+  },
+  {
+    "id": "option-9410-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Mutes audio when the game is not in focus.",
+    "ko": "게임이 포커스 상태가 아닐 때 오디오를 음소거합니다."
+  },
+  {
+    "id": "option-9424-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Show FPS Counter",
+    "ko": "FPS 카운터 표시"
+  },
+  {
+    "id": "option-9424-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Shows real-time frame rate (FPS) during gameplay.",
+    "ko": "게임 플레이 중 실시간 프레임 속도(FPS)를 표시합니다."
+  },
+  {
+    "id": "option-9479-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Gamma (Brightness)",
+    "ko": "감마 (밝기)"
+  },
+  {
+    "id": "option-9479-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts in-game brightness.\n\n<color=red>Beware</color>: Setting this value too high or low may wash out the appearance.",
+    "ko": "게임 내 밝기를 조절합니다.\n\n<color=red>주의</color>: 이 값을 너무 높거나 낮게 설정하면 화면이 제대로 보이지 않을 수 있습니다."
+  },
+  {
+    "id": "option-9576-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Other",
+    "ko": "기타"
+  },
+  {
+    "id": "option-9576-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Other audio related settings.",
+    "ko": "기타 입력 관련 설정"
+  },
+  {
+    "id": "option-9641-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Preferred Input Device",
+    "ko": "선호 입력 장치"
+  },
+  {
+    "id": "option-9641-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Changes the input symbols to match the preferred input device.",
+    "ko": "선호하는 입력 장치에 맞게 입력 아이콘을 변경합니다."
+  },
+  {
+    "id": "option-9662-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Resolution",
+    "ko": "해상도"
+  },
+  {
+    "id": "option-9662-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Changes game's output resolution.",
+    "ko": "게임 표시 방식에 영향을 주는 설정"
+  },
+  {
+    "id": "option-9672-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Show Tutorial Inputs",
+    "ko": "조작 튜토리얼 표시"
+  },
+  {
+    "id": "option-9672-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Shows input guides for fundamental game actions such as: moving, looking, and viewing job listings.",
+    "ko": "이동, 보기, 의뢰 목록 보기와 같은 기본적인 게임 동작에 대한\n입력 가이드를 표시합니다."
+  },
+  {
+    "id": "option-9722-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Accessibility Settings",
+    "ko": "접근성 설정"
+  },
+  {
+    "id": "option-9722-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which alter gameplay experience to accomodate impairments or disabilities.\n\nSome options may compromise intended experience, use these at your own discretion.",
+    "ko": "장애나 불편함을 고려하여 게임 플레이 경험을 변경하는 설정입니다.\n\n일부 옵션은 의도된 경험을 저해할 수 있으니 재량에 따라 사용하세요."
+  },
+  {
+    "id": "option-9734-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Maximum Frame Rate",
+    "ko": "최대 프레임률"
+  },
+  {
+    "id": "option-9734-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Sets a maximum frame rate for the game. Lower frame rates improve device battery life but significantly impact game animation quality.",
+    "ko": "게임의 최대 프레임 속도를 설정합니다. 프레임 속도가 낮으면 기기 배터리 수명이 향상되지만 게임 애니메이션 품질에 큰 영향을 미칩니다."
+  },
+  {
+    "id": "option-9798-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Effects Volume",
+    "ko": "효과음 음량"
+  },
+  {
+    "id": "option-9798-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Adjusts the volume level of sound effects, interface elements, and ambience.",
+    "ko": "효과음, UI 소리, 환경음의 음량을 조절합니다."
+  },
+  {
+    "id": "option-9805-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Pause on Overlay Open",
+    "ko": "오버레이 열 때 일시정지"
+  },
+  {
+    "id": "option-9805-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Automatically pauses the game when opening a system overlay.",
+    "ko": "시스템 오버레이를 열면 게임을 자동으로 일시 중지합니다."
+  },
+  {
+    "id": "option-9879-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Frame Rate",
+    "ko": "프레임률"
+  },
+  {
+    "id": "option-9879-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which affect the way frames are presented.",
+    "ko": "프레임 표시 방식에 영향을 주는 설정"
+  },
+  {
+    "id": "option-10061-name",
+    "screen": "옵션",
+    "field": "목록 라벨·하단 제목",
+    "en": "Camera",
+    "ko": "카메라"
+  },
+  {
+    "id": "option-10061-help",
+    "screen": "옵션",
+    "field": "하단 설명",
+    "en": "Settings which impact player camera and perspective",
+    "ko": "카메라 및 시점에 영향을 주는 설정"
+  },
+  {
+    "id": "settings-001",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Auto",
+    "ko": "자동"
+  },
+  {
+    "id": "settings-002",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "KeyboardMouse",
+    "ko": "키보드·마우스"
+  },
+  {
+    "id": "settings-003",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Gamepad",
+    "ko": "게임패드"
+  },
+  {
+    "id": "settings-004",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Xbox",
+    "ko": "Xbox (엑스박스)"
+  },
+  {
+    "id": "settings-005",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Playstation",
+    "ko": "PlayStation (플레이스테이션)"
+  },
+  {
+    "id": "settings-006",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "NintendoSwitch",
+    "ko": "Nintendo Switch (닌텐도 스위치)"
+  },
+  {
+    "id": "settings-007",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Never",
+    "ko": "사용 안 함"
+  },
+  {
+    "id": "settings-008",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Dynamic",
+    "ko": "상황에 따라"
+  },
+  {
+    "id": "settings-009",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Always",
+    "ko": "항상"
+  },
+  {
+    "id": "settings-010",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Immediate",
+    "ko": "즉시"
+  },
+  {
+    "id": "settings-011",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Quick",
+    "ko": "빠르게"
+  },
+  {
+    "id": "settings-012",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Standard",
+    "ko": "표준"
+  },
+  {
+    "id": "settings-013",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Low",
+    "ko": "낮음"
+  },
+  {
+    "id": "settings-014",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Medium",
+    "ko": "중간"
+  },
+  {
+    "id": "settings-015",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "High",
+    "ko": "높음"
+  },
+  {
+    "id": "settings-016",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Disabled",
+    "ko": "사용 안 함"
+  },
+  {
+    "id": "settings-017",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "MSAA 2x",
+    "ko": "MSAA 2x"
+  },
+  {
+    "id": "settings-018",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "MSAA 4x",
+    "ko": "MSAA 4x"
+  },
+  {
+    "id": "settings-019",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "MSAA 8x",
+    "ko": "MSAA 8x"
+  },
+  {
+    "id": "settings-020",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Windowed",
+    "ko": "창 모드"
+  },
+  {
+    "id": "settings-021",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Fullscreen",
+    "ko": "전체 화면"
+  },
+  {
+    "id": "settings-022",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "WhenControllerIsPrimary",
+    "ko": "컨트롤러 사용 시"
+  },
+  {
+    "id": "settings-023",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "None",
+    "ko": "사용 안 함"
+  },
+  {
+    "id": "settings-024",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Sans",
+    "ko": "고딕체"
+  },
+  {
+    "id": "settings-025",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Serif",
+    "ko": "명조체"
+  },
+  {
+    "id": "settings-026",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "GameTime",
+    "ko": "게임 시간"
+  },
+  {
+    "id": "settings-027",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Realtime",
+    "ko": "실제 경과 시간"
+  },
+  {
+    "id": "settings-028",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Simulation",
+    "ko": "시뮬레이션 시간"
+  },
+  {
+    "id": "settings-029",
+    "screen": "드롭다운",
+    "field": "표시 문구",
+    "en": "Large",
+    "ko": "크게"
+  },
+  {
+    "id": "settings-030",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Player",
+    "ko": "플레이어"
+  },
+  {
+    "id": "settings-031",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Items",
+    "ko": "아이템"
+  },
+  {
+    "id": "settings-032",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Console",
+    "ko": "콘솔"
+  },
+  {
+    "id": "settings-033",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Navigation",
+    "ko": "메뉴 이동"
+  },
+  {
+    "id": "settings-034",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Jump",
+    "ko": "점프"
+  },
+  {
+    "id": "settings-035",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Interact",
+    "ko": "상호작용"
+  },
+  {
+    "id": "settings-036",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Crouch",
+    "ko": "웅크리기"
+  },
+  {
+    "id": "settings-037",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Sprint",
+    "ko": "달리기"
+  },
+  {
+    "id": "settings-038",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Use Tool (1)",
+    "ko": "도구 사용 (1)"
+  },
+  {
+    "id": "settings-039",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Use Tool (2)",
+    "ko": "도구 사용 (2)"
+  },
+  {
+    "id": "settings-040",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Use Tool (Primary)",
+    "ko": "도구 사용 (주 기능)"
+  },
+  {
+    "id": "settings-041",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Use Tool (Secondary)",
+    "ko": "도구 사용 (보조 기능)"
+  },
+  {
+    "id": "settings-042",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Move Vertical",
+    "ko": "앞뒤 이동"
+  },
+  {
+    "id": "settings-043",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Move Horizontal",
+    "ko": "좌우 이동"
+  },
+  {
+    "id": "settings-044",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Look Vertical",
+    "ko": "위아래 보기"
+  },
+  {
+    "id": "settings-045",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Look Horizontal",
+    "ko": "좌우 보기"
+  },
+  {
+    "id": "settings-046",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Move Forward",
+    "ko": "앞으로 이동"
+  },
+  {
+    "id": "settings-047",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Move Backward",
+    "ko": "뒤로 이동"
+  },
+  {
+    "id": "settings-048",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Move Left",
+    "ko": "왼쪽으로 이동"
+  },
+  {
+    "id": "settings-049",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Move Right",
+    "ko": "오른쪽으로 이동"
+  },
+  {
+    "id": "settings-050",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Look Up",
+    "ko": "위 보기"
+  },
+  {
+    "id": "settings-051",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Look Down",
+    "ko": "아래 보기"
+  },
+  {
+    "id": "settings-052",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Look Left",
+    "ko": "왼쪽 보기"
+  },
+  {
+    "id": "settings-053",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Look Right",
+    "ko": "오른쪽 보기"
+  },
+  {
+    "id": "settings-054",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Open Console",
+    "ko": "콘솔 열기"
+  },
+  {
+    "id": "settings-055",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Pause",
+    "ko": "일시 정지"
+  },
+  {
+    "id": "settings-056",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Previous Console Entry",
+    "ko": "이전 콘솔 항목"
+  },
+  {
+    "id": "settings-057",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Next Console Entry",
+    "ko": "다음 콘솔 항목"
+  },
+  {
+    "id": "settings-058",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Focus",
+    "ko": "초점 맞추기"
+  },
+  {
+    "id": "settings-059",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Open Inventory",
+    "ko": "소지품 열기"
+  },
+  {
+    "id": "settings-060",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "View Job Listings",
+    "ko": "의뢰 목록 보기"
+  },
+  {
+    "id": "settings-061",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Tool Menu",
+    "ko": "도구 메뉴"
+  },
+  {
+    "id": "settings-062",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Next Tool",
+    "ko": "다음 도구"
+  },
+  {
+    "id": "settings-063",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Previous Tool",
+    "ko": "이전 도구"
+  },
+  {
+    "id": "settings-064",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Next Tool",
+    "ko": "다음 도구 장착"
+  },
+  {
+    "id": "settings-065",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Previous Tool",
+    "ko": "이전 도구 장착"
+  },
+  {
+    "id": "settings-066",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Hands",
+    "ko": "도구 해제"
+  },
+  {
+    "id": "settings-067",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Horizontal",
+    "ko": "메뉴 좌우 이동"
+  },
+  {
+    "id": "settings-068",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Vertical",
+    "ko": "메뉴 상하 이동"
+  },
+  {
+    "id": "settings-069",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Submit",
+    "ko": "확인"
+  },
+  {
+    "id": "settings-070",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Cancel",
+    "ko": "취소"
+  },
+  {
+    "id": "settings-071",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Next Tab",
+    "ko": "다음 탭"
+  },
+  {
+    "id": "settings-072",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Prev Tab",
+    "ko": "이전 탭"
+  },
+  {
+    "id": "settings-073",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Special 1",
+    "ko": "메뉴 특수 기능 1"
+  },
+  {
+    "id": "settings-074",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Special 2",
+    "ko": "메뉴 특수 기능 2"
+  },
+  {
+    "id": "settings-075",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Up",
+    "ko": "메뉴 위로 이동"
+  },
+  {
+    "id": "settings-076",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Down",
+    "ko": "메뉴 아래로 이동"
+  },
+  {
+    "id": "settings-077",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Left",
+    "ko": "메뉴 왼쪽으로 이동"
+  },
+  {
+    "id": "settings-078",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "UI Right",
+    "ko": "메뉴 오른쪽으로 이동"
+  },
+  {
+    "id": "settings-079",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Free Look",
+    "ko": "자유 시점"
+  },
+  {
+    "id": "settings-080",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Skip Cutscene",
+    "ko": "컷신 건너뛰기"
+  },
+  {
+    "id": "settings-081",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Jumps ENA up across objects or onto platforms.",
+    "ko": "에나가 물체를 뛰어넘거나 발판 위로 올라갑니다."
+  },
+  {
+    "id": "settings-082",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Interacts with the character or object in front of ENA.",
+    "ko": "에나 앞의 인물이나 물체와 상호작용합니다."
+  },
+  {
+    "id": "settings-083",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Crouches ENA down to navigate tight spaces.",
+    "ko": "에나가 좁은 곳을 지나갈 수 있도록 몸을 낮춥니다."
+  },
+  {
+    "id": "settings-084",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "I want ENA to run.",
+    "ko": "에나가 달렸으면 좋겠어."
+  },
+  {
+    "id": "settings-085",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Uses the primary function of the equipped tool.",
+    "ko": "장착한 도구의 주 기능을 사용합니다."
+  },
+  {
+    "id": "settings-086",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Uses the secondary function of the equipped tool.",
+    "ko": "장착한 도구의 보조 기능을 사용합니다."
+  },
+  {
+    "id": "settings-087",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves ENA forward or backward.",
+    "ko": "에나가 앞뒤로 이동합니다."
+  },
+  {
+    "id": "settings-088",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves ENA forward.",
+    "ko": "에나가 앞으로 이동합니다."
+  },
+  {
+    "id": "settings-089",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves ENA backward.",
+    "ko": "에나가 뒤로 이동합니다."
+  },
+  {
+    "id": "settings-090",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves ENA left or right.",
+    "ko": "에나가 좌우로 이동합니다."
+  },
+  {
+    "id": "settings-091",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves ENA to the right.",
+    "ko": "에나가 오른쪽으로 이동합니다."
+  },
+  {
+    "id": "settings-092",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves ENA to the left.",
+    "ko": "에나가 왼쪽으로 이동합니다."
+  },
+  {
+    "id": "settings-093",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera up or down.",
+    "ko": "시점을 위아래로 움직입니다."
+  },
+  {
+    "id": "settings-094",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera up.",
+    "ko": "시점을 위로 움직입니다."
+  },
+  {
+    "id": "settings-095",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera down.",
+    "ko": "시점을 아래로 움직입니다."
+  },
+  {
+    "id": "settings-096",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera left or right.",
+    "ko": "시점을 좌우로 움직입니다."
+  },
+  {
+    "id": "settings-097",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera right.",
+    "ko": "시점을 오른쪽으로 움직입니다."
+  },
+  {
+    "id": "settings-098",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera left.",
+    "ko": "시점을 왼쪽으로 움직입니다."
+  },
+  {
+    "id": "settings-099",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Hold to focus your eyes onto a distant object",
+    "ko": "길게 눌러 멀리 있는 물체에 초점을 맞춥니다."
+  },
+  {
+    "id": "settings-100",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Shows job listings, acquired tools, and dialogue history.",
+    "ko": "의뢰 목록, 획득한 도구, 대화 기록을 표시합니다."
+  },
+  {
+    "id": "settings-101",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Shows a menu to select a tool.",
+    "ko": "도구 선택 메뉴를 표시합니다."
+  },
+  {
+    "id": "settings-102",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Selects the following tool.",
+    "ko": "다음 도구를 선택합니다."
+  },
+  {
+    "id": "settings-103",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Selects the previous tool.",
+    "ko": "이전 도구를 선택합니다."
+  },
+  {
+    "id": "settings-104",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Unequip any tool currently in hand",
+    "ko": "손에 든 도구를 해제합니다."
+  },
+  {
+    "id": "settings-105",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Moves camera freely.",
+    "ko": "시점을 자유롭게 움직입니다."
+  },
+  {
+    "id": "settings-106",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Skips a paused cutscene sequence.",
+    "ko": "멈춰 있는 컷신을 건너뜁니다."
+  },
+  {
+    "id": "settings-107",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Gameplay",
+    "ko": "게임플레이"
+  },
+  {
+    "id": "settings-108",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Input",
+    "ko": "입력"
+  },
+  {
+    "id": "settings-109",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Video",
+    "ko": "화면"
+  },
+  {
+    "id": "settings-110",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Audio",
+    "ko": "오디오"
+  },
+  {
+    "id": "settings-111",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Controls",
+    "ko": "조작"
+  },
+  {
+    "id": "settings-112",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Accessibility",
+    "ko": "접근성"
+  },
+  {
+    "id": "settings-113",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset",
+    "ko": "초기화"
+  },
+  {
+    "id": "settings-114",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset Gameplay",
+    "ko": "게임플레이 설정 초기화"
+  },
+  {
+    "id": "settings-115",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset Input",
+    "ko": "입력 설정 초기화"
+  },
+  {
+    "id": "settings-116",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset Video",
+    "ko": "화면 설정 초기화"
+  },
+  {
+    "id": "settings-117",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset Audio",
+    "ko": "오디오 설정 초기화"
+  },
+  {
+    "id": "settings-118",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset Accessibility",
+    "ko": "접근성 설정 초기화"
+  },
+  {
+    "id": "settings-119",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset Resolution",
+    "ko": "해상도 초기화"
+  },
+  {
+    "id": "settings-120",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset All Settings to Default",
+    "ko": "모든 설정을 기본값으로 초기화"
+  },
+  {
+    "id": "settings-121",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "<b><color=red>Reset Everything</b>",
+    "ko": "<b><color=red>모든 데이터 초기화</b>"
+  },
+  {
+    "id": "settings-122",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Reset <b>all</b> settings to their default values as though you had never modified anything.",
+    "ko": "변경한 <b>모든</b> 설정을 기본값으로 되돌립니다."
+  },
+  {
+    "id": "settings-123",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 1",
+    "ko": "세트 1 장착"
+  },
+  {
+    "id": "settings-124",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 1\" tools",
+    "ko": "세트 1의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-125",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 2",
+    "ko": "세트 2 장착"
+  },
+  {
+    "id": "settings-126",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 2\" tools",
+    "ko": "세트 2의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-127",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 3",
+    "ko": "세트 3 장착"
+  },
+  {
+    "id": "settings-128",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 3\" tools",
+    "ko": "세트 3의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-129",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 4",
+    "ko": "세트 4 장착"
+  },
+  {
+    "id": "settings-130",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 4\" tools",
+    "ko": "세트 4의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-131",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 5",
+    "ko": "세트 5 장착"
+  },
+  {
+    "id": "settings-132",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 5\" tools",
+    "ko": "세트 5의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-133",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 6",
+    "ko": "세트 6 장착"
+  },
+  {
+    "id": "settings-134",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 6\" tools",
+    "ko": "세트 6의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-135",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 7",
+    "ko": "세트 7 장착"
+  },
+  {
+    "id": "settings-136",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 7\" tools",
+    "ko": "세트 7의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-137",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 8",
+    "ko": "세트 8 장착"
+  },
+  {
+    "id": "settings-138",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 8\" tools",
+    "ko": "세트 8의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-139",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Equip: Set 9",
+    "ko": "세트 9 장착"
+  },
+  {
+    "id": "settings-140",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Switch between \"Set 9\" tools",
+    "ko": "세트 9의 도구를 전환합니다."
+  },
+  {
+    "id": "settings-141",
+    "screen": "탭 및 초기화 화면",
+    "field": "표시 문구",
+    "en": "Completely reset <b><u>EVERYTHING</u></b> including: all save files, game settings, collectables, and other persistent data.\n<color=red>Application will close upon reset</color>",
+    "ko": "저장 파일, 설정, 수집품 등 저장된 <b><u>모든 데이터</u></b>를 삭제합니다.\n<color=red>초기화하면 게임이 종료됩니다.</color>"
+  },
+  {
+    "id": "settings-142",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset Gameplay Settings?",
+    "ko": "게임플레이 설정을 초기화할까요?"
+  },
+  {
+    "id": "settings-143",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you would like to reset gameplay settings to default values?",
+    "ko": "게임플레이 설정을 기본값으로 되돌릴까요?"
+  },
+  {
+    "id": "settings-144",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset Input Settings?",
+    "ko": "입력 설정을 초기화할까요?"
+  },
+  {
+    "id": "settings-145",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you would like to reset input settings to default values?",
+    "ko": "입력 설정을 기본값으로 되돌릴까요?"
+  },
+  {
+    "id": "settings-146",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset Video Settings?",
+    "ko": "화면 설정을 초기화할까요?"
+  },
+  {
+    "id": "settings-147",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you would like to reset video settings to default values?",
+    "ko": "화면 설정을 기본값으로 되돌릴까요?"
+  },
+  {
+    "id": "settings-148",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset Audio Settings?",
+    "ko": "오디오 설정을 초기화할까요?"
+  },
+  {
+    "id": "settings-149",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you would like to reset audio settings to default values?",
+    "ko": "오디오 설정을 기본값으로 되돌릴까요?"
+  },
+  {
+    "id": "settings-150",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset Accessibility Settings?",
+    "ko": "접근성 설정을 초기화할까요?"
+  },
+  {
+    "id": "settings-151",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you would like to reset accessibility settings to default values?",
+    "ko": "접근성 설정을 기본값으로 되돌릴까요?"
+  },
+  {
+    "id": "settings-152",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset All Settings?",
+    "ko": "모든 설정을 초기화할까요?"
+  },
+  {
+    "id": "settings-153",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you want to reset all settings to their default value?\n\n<i><color=yellow>This action cannot be undone!</color></i>",
+    "ko": "모든 설정을 기본값으로 되돌릴까요?\n\n<i><color=yellow>이 작업은 되돌릴 수 없습니다!</color></i>"
+  },
+  {
+    "id": "settings-154",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "<color=red>Reset <u>EVERYTHING</u>?</color>",
+    "ko": "<color=red><u>모든 데이터</u>를 초기화할까요?</color>"
+  },
+  {
+    "id": "settings-155",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Are you sure you want to reset <i>EVERYTHING</i>? This resets all save files, options, collectables, and other saved information.\n\n<i><color=red>This action cannot be undone!</color></i>\n<color=yellow>The application will close upon reset</color>",
+    "ko": "<i>모든 데이터</i>를 초기화할까요? 모든 저장 파일, 설정, 수집품과 그 밖의 저장 정보가 삭제됩니다.\n\n<i><color=red>이 작업은 되돌릴 수 없습니다!</color></i>\n<color=yellow>초기화하면 게임이 종료됩니다.</color>"
+  },
+  {
+    "id": "settings-156",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Reset",
+    "ko": "초기화"
+  },
+  {
+    "id": "settings-157",
+    "screen": "초기화 확인",
+    "field": "표시 문구",
+    "en": "Cancel",
+    "ko": "취소"
+  },
+  {
+    "id": "settings-158",
+    "screen": "설정 버튼",
+    "field": "표시 문구",
+    "en": "Reset",
+    "ko": "초기화"
+  },
+  {
+    "id": "settings-159",
+    "screen": "설정 버튼",
+    "field": "표시 문구",
+    "en": "Cancel",
+    "ko": "취소"
+  },
+  {
+    "id": "settings-160",
+    "screen": "설정 버튼",
+    "field": "표시 문구",
+    "en": "Save Changes",
+    "ko": "변경 사항 저장"
+  },
+  {
+    "id": "settings-161",
+    "screen": "설정 버튼",
+    "field": "표시 문구",
+    "en": "Revert Changes",
+    "ko": "변경 사항 되돌리기"
+  },
+  {
+    "id": "settings-162",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Remap controls for \"Player\"",
+    "ko": "‘플레이어’ 조작을 변경합니다."
+  },
+  {
+    "id": "settings-163",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Remap controls for \"Items\"",
+    "ko": "‘아이템’ 조작을 변경합니다."
+  },
+  {
+    "id": "settings-164",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Remap controls for \"Console\"",
+    "ko": "‘콘솔’ 조작을 변경합니다."
+  },
+  {
+    "id": "settings-165",
+    "screen": "키 재설정",
+    "field": "표시 문구",
+    "en": "Remap controls for \"UI Navigation\"",
+    "ko": "‘메뉴 이동’ 조작을 변경합니다."
+  },
+  {
+    "id": "settings-166",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "Keyboard",
+    "ko": "키보드"
+  },
+  {
+    "id": "settings-167",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "Mouse",
+    "ko": "마우스"
+  },
+  {
+    "id": "settings-168",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "Controller",
+    "ko": "컨트롤러"
+  },
+  {
+    "id": "settings-169",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "Special Device",
+    "ko": "특수 장치"
+  },
+  {
+    "id": "settings-170",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "Input to change control on <color=yellow>",
+    "ko": "조작을 바꾸려면 <color=yellow>"
+  },
+  {
+    "id": "settings-171",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "</color>:",
+    "ko": "</color>에서 입력하세요."
+  },
+  {
+    "id": "settings-172",
+    "screen": "키 재설정 안내",
+    "field": "표시 문구",
+    "en": "Modify the control for \"",
+    "ko": "다음 동작의 입력을 변경합니다. \""
+  }
+]

@@ -1,0 +1,5 @@
+dist/
+*.user
+*.log
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "place-uncanny-streets-bright",
+    "screen": "Save slot",
+    "location": "resources.assets / PathID 7151 / USBright.displayName",
+    "en": "Uncanny Streets",
+    "previous_ko": "기묘한 거리",
+    "ko": "괴상한 거리"
+  },
+  {
+    "id": "place-uncanny-streets-dark",
+    "screen": "Save slot",
+    "location": "resources.assets / PathID 7151 / USDark.displayName",
+    "en": "Uncanny Streets",
+    "previous_ko": "기묘한 거리",
+    "ko": "괴상한 거리"
+  },
+  {
+    "id": "guide-board-recall-hold",
+    "screen": "Board input guide",
+    "location": "sharedassets1.assets and sharedassets7.assets / JoelG.ENA4.InputGuide.InputAction.Description",
+    "en": "Recall (Hold)",
+    "ko": "회수 (길게 누르기)"
+  }
+]
