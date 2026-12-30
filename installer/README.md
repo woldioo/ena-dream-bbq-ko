@@ -1,33 +1,66 @@
-# 패치 빌드
+# Windows용 한국어 패치 빌드
 
-`Build-Patch.ps1`은 번역 JSON의 변경을 임시 게임 파일에 적용하고, 순정 파일과 비교해 만든 바이너리 변경분을 설치기에 넣습니다. 빌드 결과는 Windows 설치기와 `SHA256SUMS.txt`입니다. 전체 빌드에는 순정 게임 데이터와 개발용 기준 ZIP(구 v1.1.1 수동 패치)이 필요합니다. 이 ZIP은 별도로 보관하는 개발용 파일이며 공개 배포본에는 포함되지 않습니다. 빌드는 두 입력의 해시를 확인합니다.
+게임에 패치를 설치하려면 [플레이어용 설치 안내](../README.md)를 보세요. 이 문서는 번역을 설치기로 만드는 개발자를 위한 안내입니다.
 
-## 전체 빌드
+## 작업에 필요한 자료
 
-Windows에서 Node.js 22.2 이상과 .NET Framework C# 컴파일러를 준비합니다. 저장소 루트에서 실행하고 두 입력 경로는 각자의 파일 위치로 바꿉니다.
+| 할 일 | 필요한 자료 |
+| --- | --- |
+| 번역 수정 | 저장소의 [번역 JSON](../translations/README.md) |
+| 대사 줄바꿈 검수 | 저장소와 Node.js 22.2 이상 |
+| 번역을 반영한 전체 빌드 | 저장소, 순정 게임 데이터, 개발용 기준 ZIP, 아래 개발 도구 |
+| 이미 패치된 파일로 설치기만 제작 | 저장소, 순정 게임 데이터, 패치된 게임 데이터, Windows PowerShell과 .NET Framework C# 컴파일러 |
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Patch.ps1 -BaselineZip "C:\path\ENA-Dream-BBQ-KO-Manual-v1.1.1.zip" -StockData "C:\path\ENA-4-DreamBBQ_Data" -PatchVersion "1"
-```
+**전체 빌드에는 별도로 보관하는 개발용 기준 ZIP이 필요합니다.** 공개 릴리스의 설치기와 GitHub에서 내려받는 소스 ZIP은 이 입력을 대신할 수 없습니다. 기준 ZIP이 없어도 번역과 검수 결과를 기여할 수 있습니다.
 
-- 기본 출력은 `dist\v1`입니다. `-OutputDirectory`로 상위 출력 경로를 바꿀 수 있습니다. 이미 같은 버전 폴더가 있으면 새 경로를 지정하거나 버전을 바꿉니다.
-- 기본 번역 입력은 `translations`입니다. 검수용 복사본은 `-Translations`로 지정합니다. `ko`와 `stored_ko`에 적용할 문구를 적습니다.
-- 기본적으로 해시가 고정된 Mono.Cecil 0.11.6을 NuGet에서 가져옵니다. 인터넷 없이 빌드할 때는 같은 패키지의 `lib\net40\Mono.Cecil.dll`을 `-CecilDll`에 지정합니다.
+## 번역을 반영한 전체 빌드
 
-## 번역 반영 범위
+Windows PowerShell 5.1, .NET Framework C# 컴파일러, Node.js 22.2 이상을 준비하세요. 아래 명령은 모두 저장소 최상위 폴더에서 실행합니다. 예시 경로를 실제 경로로 바꾸세요.
 
-`patch/baseline-v1.1.1.json`에는 위치를 검증하기 위한 원문·위치 해시와 기준 한국어 값이 들어 있습니다. 기존 문구의 `ko`를 바꾸면 일반 대사, 컴파일된 택시 대사, Unity 직렬화 UI, DLL의 표시용 문자열과 조회 결과에 반영됩니다. Yarn 번들을 고치면 Addressables의 CRC·파일 크기·캐시 해시를 함께 갱신합니다. 위치에 `source_value`나 `display_hook`이 기록되어 있으면 번역에 쓰이는 경로를 설명하는 참조입니다.
-
-폴더별 항목 추가·삭제, `en` 또는 위치 속성 변경, 기준 문구 불일치, 치환 변수나 입력 아이콘 태그 변경은 오류를 냅니다. 지원 게임 버전·폰트·화면 배치나 새로운 텍스트 위치를 갱신할 때는 Unity 에셋과 DLL의 구조를 확인하고 기준 데이터를 함께 갱신합니다.
-
-임시 패치 파일은 번역 문구 외에 글꼴과 표시 코드가 적용된 기준 ZIP에서 시작합니다. 설치기에는 순정 파일에서 그대로 읽어 올 바이트의 위치와 새로 넣을 바이트가 들어 있습니다. 대사 번들의 경우 설치기가 순정 UnityFS 파일의 LZ4 압축을 풀어 재사용할 바이트를 읽습니다. 설치기는 지원 순정 파일의 해시를 확인하고, 모든 결과 파일을 임시로 만들어 해시를 확인한 뒤 백업과 교체를 진행합니다. 설치에는 기존 기준 ZIP이나 개발 도구가 필요 없습니다.
-
-## 설치기만 빌드
-
-Windows Forms 설치기는 `Installer.cs`에 있습니다. 검수용 패치 파일을 이미 만들어 둔 경우 순정 및 패치 파일이 담긴 각 `ENA-4-DreamBBQ_Data` 폴더를 지정하세요. `-PatchManifest`는 대상 경로와 순정 파일 해시를 기록한 `patch/manifest.tsv`를 기본값으로 사용합니다. `-PatchVersion`에는 만들 설치기의 버전을 지정합니다.
+- `-StockData`에는 지원 버전의 순정 `ENA-4-DreamBBQ_Data` 폴더를 지정합니다.
+- `-BaselineZip`에는 [기준 자료 안내](../patch/README.md)에 명시된 ZIP 파일을 지정합니다.
+- `-PatchVersion`에는 앞의 `v`를 뺀 버전을 넣습니다. 공개 버전 `v1`에 해당하는 값은 `1`입니다.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Installer.ps1 -StockData "C:\stock\ENA-4-DreamBBQ_Data" -PatchedData "C:\patched\ENA-4-DreamBBQ_Data" -PatchVersion "1"
+$build = @{
+    StockData    = 'C:\Games\ENA\ENA-4-DreamBBQ_Data'
+    BaselineZip  = 'C:\Build\ENA-Dream-BBQ-KO-Manual-v1.1.1.zip'
+    PatchVersion = '1'
+}
+.\installer\Build-Patch.ps1 @build
 ```
 
-새 설치기는 테스트용 게임 사본에서 설치, 반복 적용, 직전 복구를 확인합니다. 생성한 파일이 검수용 패치 파일과 일치하는지도 확인합니다. 바뀐 UI는 실제 해상도에서 글자 잘림과 줄바꿈을 확인합니다.
+스크립트는 DLL 문구 편집에 쓰는 Mono.Cecil 0.11.6을 NuGet에서 받아 해시를 검증합니다. 오프라인에서는 같은 패키지의 `lib\net40\Mono.Cecil.dll`을 `-CecilDll`로 지정하세요. 공개 v1 제작 당시에는 NuGet에 연결할 수 없어 별도 빌드 절차에서 0.11.4를 사용했습니다. 현재 스크립트는 0.11.4를 입력으로 허용하지 않습니다.
+
+기본 번역 폴더는 `translations`입니다. 다른 사본을 검수할 때는 `-Translations`로 폴더를 지정하세요. 빌드는 기준 파일과 번역 위치를 대조하고 임시 파일에 번역을 반영합니다. Yarn 번들이 바뀌면 Addressables의 크기, CRC와 캐시 해시도 갱신합니다.
+
+## 결과 확인
+
+예시 명령은 다음 두 파일을 만듭니다.
+
+- `dist\v1\ENA-Dream-BBQ-KO-Setup-v1.exe` — Windows 설치기
+- `dist\v1\SHA256SUMS.txt` — 설치기 검증용 SHA-256
+
+같은 버전의 폴더가 이미 있으면 전체 빌드는 중단됩니다. 다른 출력 상위 폴더를 `-OutputDirectory`로 지정하거나 `1-test.1`처럼 구별되는 테스트 버전을 사용하세요.
+
+## 설치기만 만들기
+
+번역과 글꼴이 이미 적용된 게임 데이터가 있다면 다음 명령으로 순정 파일과의 차이만 묶을 수 있습니다. 이 단계는 번역 JSON을 읽지 않습니다.
+
+```powershell
+$package = @{
+    StockData       = 'C:\Stock\ENA-4-DreamBBQ_Data'
+    PatchedData     = 'C:\Patched\ENA-4-DreamBBQ_Data'
+    OutputDirectory = 'C:\Build\Test'
+    PatchVersion    = '1-test.1'
+}
+.\installer\Build-Installer.ps1 @package
+```
+
+이 명령은 지정한 폴더에 설치기만 생성합니다. 배포용 체크섬은 별도로 작성하세요.
+
+## 배포 전 점검
+
+1. 테스트용 게임 사본에서 설치 상태 확인, 적용, 중복 적용, 직전 적용 복구를 순서대로 실행합니다.
+2. 적용 후에는 패치된 파일과, 복구 후에는 순정 파일과 대상 6개의 SHA-256을 각각 대조합니다.
+3. 게임에서 수정한 대사, 통화, 설정과 팝업을 확인합니다. [줄바꿈 보고서](dialogue-review.md)는 실제 화면 검수를 돕는 자료입니다.
