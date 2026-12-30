@@ -20,11 +20,12 @@ static class Program
     const string DataDir = "ENA-4-DreamBBQ_Data";
     const string BackupDir = "ENA-KO-backups";
     const string PackageResource = "EnaKo.Payload";
+    const string FontLicenseResource = "EnaKo.GalmuriLicense";
 
     sealed class Entry
     {
-        public string Path, Hash;
-        public HashSet<string> Accepted;
+        public string Path, Hash, StockHash, Delta;
+        public long Length;
     }
 
     sealed class Change
@@ -170,8 +171,8 @@ static class Program
         public InstallerForm()
         {
             Text = "ENA: Dream BBQ 한국어 패치 " + Version;
-            ClientSize = new Size(680, 238);
-            MinimumSize = new Size(580, 245);
+            ClientSize = new Size(680, 264);
+            MinimumSize = new Size(580, 275);
             StartPosition = FormStartPosition.CenterScreen;
             Font = new Font("Malgun Gothic", 9);
             AutoScaleMode = AutoScaleMode.Font;
@@ -212,6 +213,21 @@ static class Program
                 catch (Exception ex) { MessageBox.Show(this, Explain(ex).Message, Text); }
             });
             Controls.Add(buttons);
+            var license = new LinkLabel { Text = "갈무리11 글꼴 라이선스", Location = new Point(16, 229),
+                AutoSize = true, Anchor = AnchorStyles.Bottom | AnchorStyles.Left };
+            license.LinkClicked += delegate
+            {
+                using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(FontLicenseResource))
+                using (var reader = new StreamReader(stream, Encoding.UTF8))
+                using (var dialog = new Form { Text = "갈무리11 · SIL Open Font License 1.1",
+                    Size = new Size(660, 500), StartPosition = FormStartPosition.CenterParent })
+                {
+                    dialog.Controls.Add(new TextBox { Text = reader.ReadToEnd().Replace("&copy;", "©").Replace("\r\n", "\n").Replace("\n", "\r\n"),
+                        Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, Dock = DockStyle.Fill });
+                    dialog.ShowDialog(this);
+                }
+            };
+            Controls.Add(license);
             FormClosing += delegate(object sender, FormClosingEventArgs e)
             {
                 if (busy) { e.Cancel = true; status.Text = "파일 작업이 끝난 뒤 창을 닫을 수 있습니다."; }
@@ -375,7 +391,7 @@ static class Program
                 Directory.CreateDirectory(backups);
                 using (AcquireLock(backups))
                 {
-                    if (restore) return Restore(data, backups, zip, manifest);
+                    if (restore) return Restore(data, backups, manifest);
                     CheckInterrupted(backups);
                     return Apply(data, backups, zip, manifest);
                 }
@@ -409,17 +425,17 @@ static class Program
         throw new PatchError("RECOVERY_REQUIRED", "이전에 중단된 설치의 백업이 있습니다. 직전 적용 복구를 눌러 상태를 되돌린 뒤 다시 적용하세요.\r\n백업: " + snapshot);
     }
 
-    static long RequiredSpace(IEnumerable<Change> pending, ZipArchive zip, string data, bool restore, string snapshot)
+    static long RequiredSpace(IEnumerable<Change> pending, string data, bool restore, string snapshot)
     {
-        long backups = 0, temporary = 0;
+        long preparation = 0, temporary = 0;
         foreach (var change in pending)
         {
             var existing = new FileInfo(FullPath(data, change.Entry.Path)).Length;
-            if (!restore) backups = checked(backups + existing);
-            var incoming = restore ? new FileInfo(FullPath(snapshot, change.Entry.Path)).Length : PayloadEntry(zip, change.Entry).Length;
+            var incoming = restore ? new FileInfo(FullPath(snapshot, change.Entry.Path)).Length : change.Entry.Length;
+            preparation = checked(preparation + existing + (restore ? 0 : incoming));
             temporary = Math.Max(temporary, Math.Max(existing, incoming));
         }
-        return checked(backups + temporary + 1024 * 1024);
+        return checked(preparation + temporary + 1024 * 1024);
     }
 
     static void CheckSpace(string folder, long required)
@@ -453,14 +469,18 @@ static class Program
             while ((line = reader.ReadLine()) != null)
             {
                 var fields = line.Split('\t');
-                if (fields.Length < 3 || !Regex.IsMatch(fields[0], @"^(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+$") ||
+                long length;
+                if (fields.Length != 4 || !Regex.IsMatch(fields[0], @"^(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+$") ||
                     fields[0].Split('/').Any(x => x == "." || x == "..") ||
-                    fields.Skip(1).Any(x => !Regex.IsMatch(x, "^[0-9a-f]{64}$")))
+                    !Regex.IsMatch(fields[1], "^[0-9a-f]{64}$") || !Regex.IsMatch(fields[2], "^[0-9a-f]{64}$") ||
+                    !long.TryParse(fields[3], out length) || length <= 0)
                     throw new InvalidDataException("Invalid package manifest row");
-                list.Add(new Entry { Path = fields[0], Hash = fields[1], Accepted = new HashSet<string>(fields.Skip(2), StringComparer.OrdinalIgnoreCase) });
+                list.Add(new Entry { Path = fields[0], Hash = fields[1], StockHash = fields[2],
+                    Length = length, Delta = "delta/" + list.Count + ".bin" });
             }
         }
-        if (list.Count != 6 || list.Select(x => x.Path).Distinct().Count() != list.Count) throw new InvalidDataException("패치 파일 목록이 올바르지 않습니다.");
+        if (list.Count != 6 || list.Select(x => x.Path).Distinct(StringComparer.OrdinalIgnoreCase).Count() != list.Count)
+            throw new InvalidDataException("패치 파일 목록이 올바르지 않습니다.");
         return list;
     }
 
@@ -483,7 +503,7 @@ static class Program
             var hash = HashFile(path);
             Trace("Installed " + entry.Path + " SHA256=" + hash + ", target=" + entry.Hash);
             if (hash == entry.Hash) continue;
-            if (!entry.Accepted.Contains(hash)) throw new PatchError("FILE_MISMATCH",
+            if (hash != entry.StockHash) throw new PatchError("FILE_MISMATCH",
                 "지원 목록과 다른 게임 파일입니다.\r\n" + entry.Path +
                 "\r\n다른 모드가 적용돼 있다면 원본을 복구하세요. 의도한 변경이 없다면 Steam에서 게임 파일 무결성을 검사하세요.");
             pending.Add(new Change { Entry = entry, Before = hash });
@@ -497,13 +517,13 @@ static class Program
         var pending = ValidateInstalled(data, manifest);
         if (pending.Count == 0) return "이미 이 버전이 적용돼 있습니다.";
         EnsureWritableTargets(data, pending);
-        CheckSpace(data, RequiredSpace(pending, zip, data, false, null));
-        foreach (var c in pending)
-        {
-            using (var file = OpenPayload(zip, c.Entry))
-                if (Hash(file) != c.Entry.Hash) throw new PatchError("PACKAGE", "설치기에 들어 있는 파일의 해시가 일치하지 않습니다. 설치기를 다시 다운로드하세요.\r\n" + c.Entry.Path);
-        }
+        CheckSpace(data, RequiredSpace(pending, data, false, null));
+        using (var staged = new PreparedFiles(backups, data, pending, zip))
+            return CommitPatch(data, backups, pending, staged);
+    }
 
+    static string CommitPatch(string data, string backups, List<Change> pending, PreparedFiles staged)
+    {
         var snapshot = FullPath(backups, DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff") + "-" + Guid.NewGuid().ToString("N").Substring(0, 8));
         Directory.CreateDirectory(snapshot);
         Trace("Snapshot=" + snapshot);
@@ -528,7 +548,7 @@ static class Program
 
         try
         {
-            ChangeFiles(data, zip, snapshot, pending, false);
+            ChangeFiles(data, staged, snapshot, pending, false);
         }
         catch (PatchError ex)
         {
@@ -553,7 +573,7 @@ static class Program
         catch (Exception ex) { Trace("Could not mark snapshot as rolled back: " + ex); }
     }
 
-    static string Restore(string data, string backups, ZipArchive zip, List<Entry> manifest)
+    static string Restore(string data, string backups, List<Entry> manifest)
     {
         var snapshot = LatestSnapshot(backups);
         if (snapshot == null)
@@ -568,7 +588,7 @@ static class Program
             if (fields.Length != (versioned ? 3 : 2) || !found.Add(fields[0]))
                 throw new PatchError("BACKUP_INVALID", "백업 목록이 손상되었습니다. 백업 폴더를 보관하고 진단 로그를 확인하세요.\r\n" + snapshot);
             var e = manifest.SingleOrDefault(m => m.Path == fields[0]);
-            if (e == null || !e.Accepted.Contains(fields[1]))
+            if (e == null || e.StockHash != fields[1])
                 throw new PatchError("BACKUP_INVALID", "이 설치기의 지원 목록과 일치하지 않는 백업입니다. 해당 백업을 만든 설치기를 사용하세요.\r\n" + fields[0]);
             if (versioned && fields[2] != e.Hash)
                 throw new PatchError("BACKUP_VERSION", "다른 버전의 설치기가 만든 백업입니다. 해당 백업을 만든 설치기를 사용하세요.\r\n" + fields[0]);
@@ -589,18 +609,16 @@ static class Program
         if (pending.Count != 0)
         {
             EnsureWritableTargets(data, pending);
-            CheckSpace(data, RequiredSpace(pending, zip, data, true, snapshot));
-            foreach (var c in pending)
-                using (var payload = OpenPayload(zip, c.Entry))
-                    if (Hash(payload) != c.Entry.Hash) throw new InvalidDataException("Package required to roll back a failed restore: " + c.Entry.Path);
-            ChangeFiles(data, zip, snapshot, pending, true);
+            CheckSpace(data, RequiredSpace(pending, data, true, snapshot));
+            using (var staged = new PreparedFiles(backups, data, pending, null))
+                ChangeFiles(data, staged, snapshot, pending, true);
         }
         File.WriteAllText(FullPath(snapshot, "restored"), DateTime.UtcNow.ToString("O"));
         return pending.Count == 0 ? "파일이 이미 적용 전 상태입니다. 백업의 복구 기록을 정리했습니다."
             : "직전 적용 전 상태로 복구했습니다. 교체: " + pending.Count + "개.";
     }
 
-    static void ChangeFiles(string data, ZipArchive zip, string snapshot, List<Change> pending, bool restore)
+    static void ChangeFiles(string data, PreparedFiles staged, string snapshot, List<Change> pending, bool restore)
     {
         var completed = new List<Change>();
         Change active = null;
@@ -615,8 +633,12 @@ static class Program
                 Trace((restore ? "Restoring " : "Applying ") + c.Entry.Path);
                 if (HashFile(target) != expected)
                     throw new PatchError("FILE_CHANGED", "작업 도중 게임 파일이 바뀌었습니다. Steam의 업데이트와 다른 패치 작업이 끝난 뒤 다시 시도하세요.");
-                using (var input = restore ? File.OpenRead(FullPath(snapshot, c.Entry.Path)) : OpenPayload(zip, c.Entry))
-                    ReplaceFile(target, input, next);
+                if (restore)
+                {
+                    using (var input = File.OpenRead(FullPath(snapshot, c.Entry.Path)))
+                        ReplaceFile(target, input, next);
+                }
+                else ReplaceFile(target, staged.Read(c.Entry), next);
                 completed.Add(c);
                 if (HashFile(target) != next)
                     throw new PatchError("VERIFY_FAILED", "교체한 게임 파일의 해시가 일치하지 않습니다. 진단 로그를 확인하세요.");
@@ -641,8 +663,12 @@ static class Program
                     var target = FullPath(data, c.Entry.Path);
                     if (HashFile(target) != (restore ? c.Before : c.Entry.Hash))
                         throw new IOException("File changed since replacement.");
-                    using (var input = restore ? OpenPayload(zip, c.Entry) : File.OpenRead(FullPath(snapshot, c.Entry.Path)))
-                        ReplaceFile(target, input, restore ? c.Entry.Hash : c.Before);
+                    if (restore) ReplaceFile(target, staged.Read(c.Entry), c.Entry.Hash);
+                    else
+                    {
+                        using (var input = File.OpenRead(FullPath(snapshot, c.Entry.Path)))
+                            ReplaceFile(target, input, c.Before);
+                    }
                     if (HashFile(target) != (restore ? c.Entry.Hash : c.Before)) throw new IOException("Rollback hash mismatch.");
                     Trace("Rolled back " + c.Entry.Path);
                 }
@@ -657,15 +683,69 @@ static class Program
         }
     }
 
-    static ZipArchiveEntry PayloadEntry(ZipArchive zip, Entry entry)
+    sealed class PreparedFiles : IDisposable
     {
-        var name = DataDir + "/" + entry.Path;
-        var item = zip.Entries.SingleOrDefault(x => x.FullName.Replace('\\', '/') == name);
-        if (item == null) throw new InvalidDataException("Missing package entry: " + entry.Path);
-        return item;
+        readonly Dictionary<Entry, FileStream> files = new Dictionary<Entry, FileStream>();
+
+        public PreparedFiles(string backups, string data, IEnumerable<Change> pending, ZipArchive zip)
+        {
+            try
+            {
+                foreach (var change in pending)
+                {
+                    var entry = change.Entry;
+                    var temp = FullPath(backups, "prepared-" + Guid.NewGuid().ToString("N") + ".tmp");
+                    var output = new FileStream(temp, FileMode.CreateNew, FileAccess.ReadWrite,
+                        FileShare.None, 65536, FileOptions.DeleteOnClose);
+                    files.Add(entry, output);
+                    using (var input = File.OpenRead(FullPath(data, entry.Path)))
+                    {
+                        var expected = zip == null ? entry.Hash : change.Before;
+                        if (Hash(input) != expected)
+                            throw new PatchError("FILE_CHANGED", "작업 도중 게임 파일이 바뀌었습니다.\r\n" + entry.Path);
+                        input.Position = 0;
+                        if (zip == null) input.CopyTo(output);
+                        else WritePatchedFile(zip, entry, input, output);
+                    }
+                    if (Hash(Read(entry)) != entry.Hash)
+                        throw new PatchError("VERIFY_FAILED", "준비한 파일이 예상한 내용과 일치하지 않습니다.\r\n" + entry.Path);
+                }
+            }
+            catch
+            {
+                Dispose();
+                throw;
+            }
+        }
+
+        public Stream Read(Entry entry)
+        {
+            var file = files[entry];
+            file.Position = 0;
+            return file;
+        }
+
+        public void Dispose()
+        {
+            foreach (var file in files.Values) file.Dispose();
+        }
     }
 
-    static Stream OpenPayload(ZipArchive zip, Entry entry) { return PayloadEntry(zip, entry).Open(); }
+    static void WritePatchedFile(ZipArchive zip, Entry entry, Stream input, Stream output)
+    {
+        var item = zip.Entries.SingleOrDefault(x => x.FullName.Replace('\\', '/') == entry.Delta);
+        if (item == null) throw new InvalidDataException("Missing delta: " + entry.Path);
+        using (var delta = item.Open())
+        {
+            if (entry.Path.EndsWith(".bundle", StringComparison.OrdinalIgnoreCase))
+            {
+                using (var decoded = UnityBundle.Decode(input))
+                    BinaryDelta.Apply(decoded, delta, output, entry.Length);
+            }
+            else BinaryDelta.Apply(input, delta, output, entry.Length);
+        }
+    }
+
     static void ReplaceFile(string target, Stream contents, string sha)
     {
         var temp = Path.Combine(Path.GetDirectoryName(target), ".ena-ko-" + Guid.NewGuid().ToString("N") + ".tmp");

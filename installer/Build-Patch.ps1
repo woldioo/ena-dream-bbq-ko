@@ -1,12 +1,11 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)][string]$BaselineZip,
     [Parameter(Mandatory = $true)][string]$StockData,
     [Parameter(Mandatory = $true)][ValidatePattern('^\d+\.\d+(?:\.\d+)?(?:-[a-zA-Z0-9][a-zA-Z0-9.-]*)?$')][string]$PatchVersion,
     [string]$Translations,
     [string]$OutputDirectory,
-    [string]$CecilDll,
-    [string[]]$PreviousManifest = @()
+    [string]$CecilDll
 )
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path -Parent $PSScriptRoot
@@ -53,18 +52,6 @@ foreach ($name in $baseline.Keys) {
     Assert-Hash (Join-Path $stock $name) $baseline[$name][1] '순정 게임 데이터'
 }
 
-$previous = [Collections.Generic.List[object]]::new()
-foreach ($path in $PreviousManifest) {
-    $fullPath = (Resolve-Path -LiteralPath $path).Path
-    $prior = Read-Manifest $fullPath 3
-    if ($prior.Count -ne $baseline.Count) { throw "이전 매니페스트의 파일 수가 다릅니다. $fullPath" }
-    foreach ($name in $baseline.Keys) {
-        if (!$prior.Contains($name) -or $prior[$name][1] -ine $baseline[$name][1]) {
-            throw "이전 매니페스트의 게임 경로 또는 순정 해시가 다릅니다. $fullPath · $name"
-        }
-    }
-    $previous.Add($prior)
-}
 $directory = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
 $result = Join-Path $directory "v$PatchVersion"
 if (Test-Path -LiteralPath $result) { throw "출력 폴더가 이미 있습니다. 다른 버전 또는 출력 경로를 사용하세요. $result" }
@@ -114,35 +101,10 @@ try {
 
     $deliverables = Join-Path $work 'output'
     New-Item -ItemType Directory -Path $deliverables | Out-Null
-    $manual = Join-Path $deliverables "ENA-Dream-BBQ-KO-Manual-v$PatchVersion.zip"
-    $manifest = Join-Path $deliverables 'manifest.tsv'
-    $manifestLines = [Collections.Generic.List[string]]::new()
-    $zip = [IO.Compression.ZipFile]::Open($manual, [IO.Compression.ZipArchiveMode]::Create)
-    try {
-        foreach ($name in $baseline.Keys) {
-            $source = Join-Path $data $name
-            $hash = (Get-FileHash -LiteralPath $source).Hash.ToLowerInvariant()
-            $accepted = @($baseline[$name] | Select-Object -Skip 1)
-            $accepted += $baseline[$name][0]
-            foreach ($prior in $previous) { $accepted += $prior[$name][0] }
-            $accepted = @($accepted | Select-Object -Unique)
-            $manifestLines.Add((@($name, $hash) + $accepted) -join [char]9)
-            $entry = $zip.CreateEntry(('ENA-4-DreamBBQ_Data/' + $name), [IO.Compression.CompressionLevel]::Optimal)
-            $entry.LastWriteTime = [DateTimeOffset]::new(2000, 1, 1, 0, 0, 0, [TimeSpan]::Zero)
-            $inputFile = [IO.File]::OpenRead($source)
-            try {
-                $entryStream = $entry.Open()
-                try { $inputFile.CopyTo($entryStream) } finally { $entryStream.Dispose() }
-            } finally { $inputFile.Dispose() }
-        }
-    } finally { $zip.Dispose() }
     $utf8 = [Text.UTF8Encoding]::new($false)
-    [IO.File]::WriteAllLines($manifest, $manifestLines, $utf8)
-    $exe = & (Join-Path $PSScriptRoot 'Build-Installer.ps1') -ManualZip $manual -OutputDirectory $deliverables -PatchManifest $manifest -PatchVersion $PatchVersion
-    $checksums = Get-Item -LiteralPath $manual, $exe.FullName | ForEach-Object {
-        (Get-FileHash -LiteralPath $_.FullName).Hash.ToLowerInvariant() + '  ' + $_.Name
-    }
-    [IO.File]::WriteAllLines((Join-Path $deliverables 'SHA256SUMS.txt'), $checksums, $utf8)
+    $exe = & (Join-Path $PSScriptRoot 'Build-Installer.ps1') -StockData $stock -PatchedData $data -OutputDirectory $deliverables -PatchVersion $PatchVersion
+    $checksum = (Get-FileHash -LiteralPath $exe.FullName).Hash.ToLowerInvariant() + '  ' + $exe.Name
+    [IO.File]::WriteAllLines((Join-Path $deliverables 'SHA256SUMS.txt'), @($checksum), $utf8)
     New-Item -ItemType Directory -Force -Path $directory | Out-Null
     $publish = Join-Path $directory ('.ena-ko-' + [Guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Path $publish | Out-Null

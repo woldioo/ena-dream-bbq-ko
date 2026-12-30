@@ -1,6 +1,6 @@
 # 패치 빌드
 
-`Build-Patch.ps1`은 번역 JSON의 변경을 게임 파일에 적용하고 수동 ZIP, 설치 EXE, `manifest.tsv`, `SHA256SUMS.txt`를 만듭니다. 순정 게임 데이터와 [한국어 패치 v1.1.1 수동 ZIP](https://github.com/woldioo/ena-dream-bbq-ko/releases/tag/v1.1.1)이 필요합니다. 빌드는 기준 ZIP과 순정 대상 파일의 해시를 확인합니다.
+`Build-Patch.ps1`은 번역 JSON의 변경을 임시 게임 파일에 적용하고, 순정 파일과 비교해 만든 바이너리 변경분을 설치기에 넣습니다. 빌드 결과는 Windows 설치기와 `SHA256SUMS.txt`입니다. 개발자가 빌드할 때는 순정 게임 데이터와 [한국어 패치 v1.1.1 기준 ZIP](https://github.com/woldioo/ena-dream-bbq-ko/releases/tag/v1.1.1)이 필요합니다. 빌드는 두 입력의 해시를 확인합니다.
 
 ## 전체 빌드
 
@@ -13,7 +13,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Patch.ps1 
 - 기본 출력은 `dist\v1.1.2-test`입니다. `-OutputDirectory`로 상위 출력 경로를 바꿀 수 있습니다. 이미 같은 버전 폴더가 있으면 새 경로를 지정하거나 버전을 바꿉니다.
 - 기본 번역 입력은 `translations`입니다. 검수용 복사본은 `-Translations`로 지정합니다. `ko`와 `stored_ko`에 적용할 문구를 적습니다.
 - 기본적으로 해시가 고정된 Mono.Cecil 0.11.6을 NuGet에서 가져옵니다. 인터넷 없이 빌드할 때는 같은 패키지의 `lib\net40\Mono.Cecil.dll`을 `-CecilDll`에 지정합니다.
-- 이 스크립트로 만든 이전 배포본 위에 덮어쓰기를 지원하려면 이전 빌드의 `manifest.tsv`를 `-PreviousManifest`로 지정합니다. 이 옵션에는 배포한 신뢰 가능한 매니페스트만 사용합니다. 복수 경로는 PowerShell에서 스크립트를 직접 호출하며 배열로 넘깁니다.
 
 ## 번역 반영 범위
 
@@ -21,14 +20,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Patch.ps1 
 
 폴더별 항목 추가·삭제, `en` 또는 위치 속성 변경, 기준 문구 불일치, 치환 변수나 입력 아이콘 태그 변경은 오류를 냅니다. 지원 게임 버전·폰트·화면 배치나 새로운 텍스트 위치를 갱신할 때는 Unity 에셋과 DLL의 구조를 확인하고 기준 데이터를 함께 갱신합니다.
 
-변경이 없는 패치 파일은 기준 ZIP에서 그대로 가져옵니다. 같은 실행 환경과 입력에서 수동 ZIP과 매니페스트를 재현할 수 있습니다. Windows C# 컴파일러가 생성한 EXE는 빌드 시점에 따라 SHA-256이 달라질 수 있습니다.
+임시 패치 파일은 번역 문구 외에 글꼴과 표시 코드가 적용된 기준 ZIP에서 시작합니다. 설치기에는 순정 파일에서 그대로 읽어 올 바이트의 위치와 새로 넣을 바이트가 들어 있습니다. 대사 번들의 경우 설치기가 순정 UnityFS 파일의 LZ4 압축을 풀어 재사용할 바이트를 읽습니다. 설치기는 지원 순정 파일의 해시를 확인하고, 모든 결과 파일을 임시로 만들어 해시를 확인한 뒤 백업과 교체를 진행합니다. 설치에는 기존 기준 ZIP이나 개발 도구가 필요 없습니다.
 
 ## 설치기만 빌드
 
-Windows Forms 설치기는 `Installer.cs`에 있습니다. 이미 빌드한 ZIP으로 설치기만 재빌드하려면 ZIP과 같은 빌드에서 나온 매니페스트와 버전을 지정합니다. `-PatchManifest`와 `-PatchVersion`을 생략하면 v1.1.1 기준값을 사용합니다.
+Windows Forms 설치기는 `Installer.cs`에 있습니다. 검수용 패치 파일을 이미 만들어 둔 경우 순정 및 패치 파일이 담긴 각 `ENA-4-DreamBBQ_Data` 폴더를 지정하세요. `-PatchManifest`는 대상 경로와 순정 파일 해시를 기록한 `patch/manifest.tsv`를 기본값으로 사용합니다. `-PatchVersion`에는 만들 설치기의 버전을 지정합니다.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Installer.ps1 -ManualZip "C:\path\ENA-Dream-BBQ-KO-Manual-v1.1.2-test.zip" -PatchManifest "C:\path\manifest.tsv" -PatchVersion "1.1.2-test"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Installer.ps1 -StockData "C:\stock\ENA-4-DreamBBQ_Data" -PatchedData "C:\patched\ENA-4-DreamBBQ_Data" -PatchVersion "1.1.2-test"
 ```
 
-새 배포본은 테스트용 게임 사본에서 설치·반복 적용·직전 복구를 확인합니다. 바뀐 UI는 실제 해상도에서 글자 잘림과 줄바꿈을 확인합니다.
+새 설치기는 테스트용 게임 사본에서 설치, 반복 적용, 직전 복구를 확인합니다. 생성한 파일이 검수용 패치 파일과 일치하는지도 확인합니다. 바뀐 UI는 실제 해상도에서 글자 잘림과 줄바꿈을 확인합니다.

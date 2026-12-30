@@ -1876,7 +1876,7 @@
       "id": "option-9087-help",
       "category": "옵션",
       "en": "Other video settings that don't fit into other categories",
-      "ko": "기타 입력 관련 설정",
+      "ko": "다른 항목에 속하지 않는 화면 설정입니다.",
       "locations": [
         {
           "file": "resources.assets",
@@ -2254,7 +2254,7 @@
       "id": "option-9354-help",
       "category": "옵션",
       "en": "Other settings which alter game behavior",
-      "ko": "기타 입력 관련 설정",
+      "ko": "게임 동작에 영향을 주는 기타 설정입니다.",
       "locations": [
         {
           "file": "resources.assets",
@@ -2470,7 +2470,7 @@
       "id": "option-9576-help",
       "category": "옵션",
       "en": "Other audio related settings.",
-      "ko": "기타 입력 관련 설정",
+      "ko": "그 밖의 오디오 설정입니다.",
       "locations": [
         {
           "file": "resources.assets",
@@ -2578,7 +2578,7 @@
       "id": "option-9662-help",
       "category": "옵션",
       "en": "Changes game's output resolution.",
-      "ko": "게임 표시 방식에 영향을 주는 설정",
+      "ko": "게임의 출력 해상도를 변경합니다.",
       "locations": [
         {
           "file": "resources.assets",
