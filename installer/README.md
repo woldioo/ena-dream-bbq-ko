@@ -1,16 +1,16 @@
 # 패치 빌드
 
-`Build-Patch.ps1`은 번역 JSON의 변경을 임시 게임 파일에 적용하고, 순정 파일과 비교해 만든 바이너리 변경분을 설치기에 넣습니다. 빌드 결과는 Windows 설치기와 `SHA256SUMS.txt`입니다. 개발자가 빌드할 때는 순정 게임 데이터와 [한국어 패치 v1.1.1 기준 ZIP](https://github.com/woldioo/ena-dream-bbq-ko/releases/tag/v1.1.1)이 필요합니다. 빌드는 두 입력의 해시를 확인합니다.
+`Build-Patch.ps1`은 번역 JSON의 변경을 임시 게임 파일에 적용하고, 순정 파일과 비교해 만든 바이너리 변경분을 설치기에 넣습니다. 빌드 결과는 Windows 설치기와 `SHA256SUMS.txt`입니다. 전체 빌드에는 순정 게임 데이터와 개발용 기준 ZIP(구 v1.1.1 수동 패치)이 필요합니다. 이 ZIP은 별도로 보관하는 개발용 파일이며 공개 배포본에는 포함되지 않습니다. 빌드는 두 입력의 해시를 확인합니다.
 
 ## 전체 빌드
 
 Windows에서 Node.js 22.2 이상과 .NET Framework C# 컴파일러를 준비합니다. 저장소 루트에서 실행하고 두 입력 경로는 각자의 파일 위치로 바꿉니다.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Patch.ps1 -BaselineZip "C:\path\ENA-Dream-BBQ-KO-Manual-v1.1.1.zip" -StockData "C:\path\ENA-4-DreamBBQ_Data" -PatchVersion "1.1.2-test"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Patch.ps1 -BaselineZip "C:\path\ENA-Dream-BBQ-KO-Manual-v1.1.1.zip" -StockData "C:\path\ENA-4-DreamBBQ_Data" -PatchVersion "1"
 ```
 
-- 기본 출력은 `dist\v1.1.2-test`입니다. `-OutputDirectory`로 상위 출력 경로를 바꿀 수 있습니다. 이미 같은 버전 폴더가 있으면 새 경로를 지정하거나 버전을 바꿉니다.
+- 기본 출력은 `dist\v1`입니다. `-OutputDirectory`로 상위 출력 경로를 바꿀 수 있습니다. 이미 같은 버전 폴더가 있으면 새 경로를 지정하거나 버전을 바꿉니다.
 - 기본 번역 입력은 `translations`입니다. 검수용 복사본은 `-Translations`로 지정합니다. `ko`와 `stored_ko`에 적용할 문구를 적습니다.
 - 기본적으로 해시가 고정된 Mono.Cecil 0.11.6을 NuGet에서 가져옵니다. 인터넷 없이 빌드할 때는 같은 패키지의 `lib\net40\Mono.Cecil.dll`을 `-CecilDll`에 지정합니다.
 
@@ -27,7 +27,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Patch.ps1 
 Windows Forms 설치기는 `Installer.cs`에 있습니다. 검수용 패치 파일을 이미 만들어 둔 경우 순정 및 패치 파일이 담긴 각 `ENA-4-DreamBBQ_Data` 폴더를 지정하세요. `-PatchManifest`는 대상 경로와 순정 파일 해시를 기록한 `patch/manifest.tsv`를 기본값으로 사용합니다. `-PatchVersion`에는 만들 설치기의 버전을 지정합니다.
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Installer.ps1 -StockData "C:\stock\ENA-4-DreamBBQ_Data" -PatchedData "C:\patched\ENA-4-DreamBBQ_Data" -PatchVersion "1.1.2-test"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Build-Installer.ps1 -StockData "C:\stock\ENA-4-DreamBBQ_Data" -PatchedData "C:\patched\ENA-4-DreamBBQ_Data" -PatchVersion "1"
 ```
 
 새 설치기는 테스트용 게임 사본에서 설치, 반복 적용, 직전 복구를 확인합니다. 생성한 파일이 검수용 패치 파일과 일치하는지도 확인합니다. 바뀐 UI는 실제 해상도에서 글자 잘림과 줄바꿈을 확인합니다.

@@ -2,7 +2,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$BaselineZip,
     [Parameter(Mandatory = $true)][string]$StockData,
-    [Parameter(Mandatory = $true)][ValidatePattern('^\d+\.\d+(?:\.\d+)?(?:-[a-zA-Z0-9][a-zA-Z0-9.-]*)?$')][string]$PatchVersion,
+    [Parameter(Mandatory = $true)][ValidatePattern('^\d+(?:\.\d+){0,2}(?:-[a-zA-Z0-9][a-zA-Z0-9.-]*)?$')][string]$PatchVersion,
     [string]$Translations,
     [string]$OutputDirectory,
     [string]$CecilDll

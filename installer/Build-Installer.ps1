@@ -4,7 +4,7 @@ param(
     [Parameter(Mandatory = $true)][string]$PatchedData,
     [string]$OutputDirectory,
     [string]$PatchManifest,
-    [ValidatePattern('^\d+\.\d+(?:\.\d+)?(?:-[a-zA-Z0-9.-]*)?$')][string]$PatchVersion = '1.1.1'
+    [ValidatePattern('^\d+(?:\.\d+){0,2}(?:-[a-zA-Z0-9.-]*)?$')][string]$PatchVersion = '1'
 )
 
 $ErrorActionPreference = 'Stop'
